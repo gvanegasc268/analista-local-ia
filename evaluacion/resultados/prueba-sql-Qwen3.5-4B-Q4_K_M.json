@@ -1,0 +1,739 @@
+{
+ "modelo": "Qwen3.5-4B-Q4_K_M",
+ "modo": "sql",
+ "conjunto": "prueba",
+ "preguntas": 80,
+ "correctas": 43,
+ "acierto": 0.537,
+ "por_categoria": {
+  "total": "8/8",
+  "filtro": "6/10",
+  "ranking": "8/10",
+  "evolucion": "1/8",
+  "variacion": "0/8",
+  "umbral": "6/8",
+  "razon": "5/8",
+  "empresa": "0/6",
+  "combinada": "1/6",
+  "fuera": "8/8"
+ },
+ "ms_mediana": 2671,
+ "ms_p95": 9989,
+ "tokens_por_segundo": 16.4,
+ "casos": [
+  {
+   "id": "prueba-01",
+   "categoria": "total",
+   "correcta": true,
+   "ms": 5563,
+   "tokens": 20,
+   "tokens_por_segundo": 11.6,
+   "producido": "SELECT SUM(utilidad_neta) FROM reportes WHERE anio = 2024"
+  },
+  {
+   "id": "prueba-02",
+   "categoria": "total",
+   "correcta": true,
+   "ms": 1071,
+   "tokens": 18,
+   "tokens_por_segundo": 21.5,
+   "producido": "SELECT SUM(patrimonio) FROM reportes WHERE anio = 2025"
+  },
+  {
+   "id": "prueba-03",
+   "categoria": "total",
+   "correcta": true,
+   "ms": 1089,
+   "tokens": 19,
+   "tokens_por_segundo": 21.4,
+   "producido": "SELECT SUM(pasivos) FROM reportes WHERE anio = 2023"
+  },
+  {
+   "id": "prueba-04",
+   "categoria": "total",
+   "correcta": true,
+   "ms": 1217,
+   "tokens": 21,
+   "tokens_por_segundo": 21.6,
+   "producido": "SELECT SUM(gastos_administracion) FROM reportes WHERE anio = 2022"
+  },
+  {
+   "id": "prueba-05",
+   "categoria": "total",
+   "correcta": true,
+   "ms": 988,
+   "tokens": 16,
+   "tokens_por_segundo": 21.1,
+   "producido": "SELECT COUNT(*) FROM reportes WHERE anio = 2021"
+  },
+  {
+   "id": "prueba-06",
+   "categoria": "total",
+   "correcta": true,
+   "ms": 1084,
+   "tokens": 19,
+   "tokens_por_segundo": 21.5,
+   "producido": "SELECT SUM(efectivo) FROM reportes WHERE anio = 2024"
+  },
+  {
+   "id": "prueba-07",
+   "categoria": "total",
+   "correcta": true,
+   "ms": 1129,
+   "tokens": 20,
+   "tokens_por_segundo": 21.4,
+   "producido": "SELECT SUM(costo_ventas) FROM reportes WHERE anio = 2025"
+  },
+  {
+   "id": "prueba-08",
+   "categoria": "total",
+   "correcta": true,
+   "ms": 1540,
+   "tokens": 28,
+   "tokens_por_segundo": 21.8,
+   "producido": "SELECT SUM(costos_financieros) AS total_costos_financieros FROM reportes WHERE anio = 2023"
+  },
+  {
+   "id": "prueba-09",
+   "categoria": "filtro",
+   "correcta": true,
+   "ms": 1534,
+   "tokens": 28,
+   "tokens_por_segundo": 21.7,
+   "producido": "SELECT SUM(ingresos) FROM reportes WHERE departamento = 'Boyacá' AND anio = 2025"
+  },
+  {
+   "id": "prueba-10",
+   "categoria": "filtro",
+   "correcta": true,
+   "ms": 1382,
+   "tokens": 26,
+   "tokens_por_segundo": 21.8,
+   "producido": "SELECT SUM(activos) FROM reportes WHERE sector = 'Salud' AND anio = 2024"
+  },
+  {
+   "id": "prueba-11",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": 1552,
+   "tokens": 29,
+   "tokens_por_segundo": 21.3,
+   "producido": "SELECT COUNT(*) AS cantidad_empresas FROM reportes WHERE sector = 'Inmobiliario' AND departamento = 'Cundinamarca'"
+  },
+  {
+   "id": "prueba-12",
+   "categoria": "filtro",
+   "correcta": true,
+   "ms": 1944,
+   "tokens": 37,
+   "tokens_por_segundo": 21.1,
+   "producido": "SELECT SUM(pasivos) AS deudas FROM reportes WHERE sector = 'Minas y petróleo' AND departamento = 'Meta' AND anio = 2022"
+  },
+  {
+   "id": "prueba-13",
+   "categoria": "filtro",
+   "correcta": true,
+   "ms": 1539,
+   "tokens": 27,
+   "tokens_por_segundo": 20.5,
+   "producido": "SELECT SUM(ingresos) FROM reportes WHERE ciudad = 'Cali' AND anio = 2023"
+  },
+  {
+   "id": "prueba-14",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": 1892,
+   "tokens": 32,
+   "tokens_por_segundo": 20.3,
+   "producido": "SELECT SUM(ingresos) AS ingresos FROM reportes WHERE grupo_niif = 'Plenas' AND anio = 2024"
+  },
+  {
+   "id": "prueba-15",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": 1923,
+   "tokens": 32,
+   "tokens_por_segundo": 19.1,
+   "producido": "SELECT SUM(ingresos) FROM reportes WHERE actividad LIKE '%Cría de aves de corral%' AND anio = 2025"
+  },
+  {
+   "id": "prueba-16",
+   "categoria": "filtro",
+   "correcta": true,
+   "ms": 1949,
+   "tokens": 36,
+   "tokens_por_segundo": 21.0,
+   "producido": "SELECT SUM(cartera) AS cartera FROM reportes WHERE departamento IN ('Antioquia', 'Valle del Cauca') AND anio = 2024"
+  },
+  {
+   "id": "prueba-17",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": 1459,
+   "tokens": 25,
+   "tokens_por_segundo": 19.8,
+   "producido": "SELECT COUNT(*) FROM reportes WHERE sector = 'Educación' AND departamento != 'Bogotá D. C.'"
+  },
+  {
+   "id": "prueba-18",
+   "categoria": "filtro",
+   "correcta": true,
+   "ms": 2697,
+   "tokens": 48,
+   "tokens_por_segundo": 19.1,
+   "producido": "SELECT SUM(gastos_ventas)\nFROM reportes\nWHERE sector = 'Financiero y seguros'\n  AND departamento = 'Bogotá D. C.'\n  AND anio = 2021"
+  },
+  {
+   "id": "prueba-19",
+   "categoria": "ranking",
+   "correcta": true,
+   "ms": 3157,
+   "tokens": 52,
+   "tokens_por_segundo": 17.8,
+   "producido": "SELECT razon_social, SUM(utilidad_neta) AS utilidad_neta FROM reportes WHERE sector = 'Financiero y seguros' AND anio = 2025 GROUP BY nit, razon_social ORDER BY utilidad_neta DESC LIMIT 5"
+  },
+  {
+   "id": "prueba-20",
+   "categoria": "ranking",
+   "correcta": false,
+   "ms": 1328,
+   "tokens": 22,
+   "tokens_por_segundo": 19.3,
+   "producido": "SELECT departamento, COUNT(*) AS num_empresas FROM reportes GROUP BY departamento ORDER BY num_empresas DESC"
+  },
+  {
+   "id": "prueba-21",
+   "categoria": "ranking",
+   "correcta": true,
+   "ms": 1635,
+   "tokens": 24,
+   "tokens_por_segundo": 17.4,
+   "producido": "SELECT razon_social, activos FROM reportes WHERE departamento = 'Tolima' ORDER BY activos DESC LIMIT 1"
+  },
+  {
+   "id": "prueba-22",
+   "categoria": "ranking",
+   "correcta": true,
+   "ms": 2765,
+   "tokens": 46,
+   "tokens_por_segundo": 18.4,
+   "producido": "SELECT razon_social, SUM(cartera) AS cartera FROM reportes WHERE sector = 'Comercio' AND anio = 2023 GROUP BY nit, razon_social ORDER BY cartera DESC LIMIT 15"
+  },
+  {
+   "id": "prueba-23",
+   "categoria": "ranking",
+   "correcta": true,
+   "ms": 2326,
+   "tokens": 38,
+   "tokens_por_segundo": 17.7,
+   "producido": "SELECT ciudad, SUM(ingresos) AS total_ventas FROM reportes WHERE anio = 2025 GROUP BY ciudad ORDER BY total_ventas DESC LIMIT 8"
+  },
+  {
+   "id": "prueba-24",
+   "categoria": "ranking",
+   "correcta": false,
+   "ms": 1703,
+   "tokens": 27,
+   "tokens_por_segundo": 17.7,
+   "producido": "SELECT sector, MIN(patrimonio) AS patrimonio_minimo FROM reportes GROUP BY sector ORDER BY patrimonio_minimo ASC LIMIT 1"
+  },
+  {
+   "id": "prueba-25",
+   "categoria": "ranking",
+   "correcta": true,
+   "ms": 3310,
+   "tokens": 50,
+   "tokens_por_segundo": 16.5,
+   "producido": "SELECT razon_social, SUM(utilidad_neta) AS utilidad_neta FROM reportes WHERE anio = 2024 AND utilidad_neta < 0 GROUP BY nit, razon_social ORDER BY utilidad_neta ASC LIMIT 10"
+  },
+  {
+   "id": "prueba-26",
+   "categoria": "ranking",
+   "correcta": true,
+   "ms": 2948,
+   "tokens": 47,
+   "tokens_por_segundo": 17.6,
+   "producido": "SELECT razon_social, SUM(inventarios) AS inventario FROM reportes WHERE sector = 'Construcción' AND anio = 2022 GROUP BY nit, razon_social ORDER BY inventario DESC LIMIT 4"
+  },
+  {
+   "id": "prueba-27",
+   "categoria": "ranking",
+   "correcta": true,
+   "ms": 2839,
+   "tokens": 44,
+   "tokens_por_segundo": 16.5,
+   "producido": "SELECT departamento, SUM(utilidad_bruta) AS utilidad_bruta\nFROM reportes\nWHERE anio = 2021\nGROUP BY departamento\nORDER BY utilidad_bruta DESC\nLIMIT 3"
+  },
+  {
+   "id": "prueba-28",
+   "categoria": "ranking",
+   "correcta": true,
+   "ms": 4498,
+   "tokens": 65,
+   "tokens_por_segundo": 15.1,
+   "producido": "SELECT razon_social, SUM(ingresos) AS ingresos\nFROM reportes\nWHERE sector = 'Agropecuario'\n  AND departamento = 'Valle del Cauca'\n  AND anio = 2025\nGROUP BY nit, razon_social\nORDER BY ingresos DESC\nLIMIT 1"
+  },
+  {
+   "id": "prueba-29",
+   "categoria": "evolucion",
+   "correcta": false,
+   "ms": 1667,
+   "tokens": 23,
+   "tokens_por_segundo": 15.9,
+   "producido": "SELECT razon_social, anio, activos FROM reportes WHERE sector = 'Educación' ORDER BY anio"
+  },
+  {
+   "id": "prueba-30",
+   "categoria": "evolucion",
+   "correcta": true,
+   "ms": 2205,
+   "tokens": 33,
+   "tokens_por_segundo": 16.2,
+   "producido": "SELECT departamento, anio, COUNT(*) AS num_empresas FROM reportes WHERE departamento = 'Magdalena' GROUP BY departamento, anio ORDER BY anio"
+  },
+  {
+   "id": "prueba-31",
+   "categoria": "evolucion",
+   "correcta": false,
+   "ms": null,
+   "tokens": 0,
+   "error": "BinderException: Binder Error: column \"razon_social\" must appear in the GROUP BY clause or must be part of an aggregate function."
+  },
+  {
+   "id": "prueba-32",
+   "categoria": "evolucion",
+   "correcta": false,
+   "ms": null,
+   "tokens": 0,
+   "error": "BinderException: Binder Error: column \"pasivos\" must appear in the GROUP BY clause or must be part of an aggregate function."
+  },
+  {
+   "id": "prueba-33",
+   "categoria": "evolucion",
+   "correcta": false,
+   "ms": 4256,
+   "tokens": 65,
+   "tokens_por_segundo": 16.2,
+   "producido": "SELECT anio, SUM(utilidad_operacional) AS utilidad_operacional_total\nFROM reportes\nWHERE sector = 'Transporte y almacenamiento'\n  AND anio IN (2023, 2024, 2025)\nGROUP BY anio\nORDER BY anio"
+  },
+  {
+   "id": "prueba-34",
+   "categoria": "evolucion",
+   "correcta": false,
+   "ms": 2785,
+   "tokens": 42,
+   "tokens_por_segundo": 16.4,
+   "producido": "SELECT razon_social, anio, utilidad_neta FROM reportes WHERE razon_social = 'OLIMPICA' AND anio BETWEEN 2021 AND 2025 ORDER BY anio"
+  },
+  {
+   "id": "prueba-35",
+   "categoria": "evolucion",
+   "correcta": false,
+   "ms": 3234,
+   "tokens": 46,
+   "tokens_por_segundo": 15.5,
+   "producido": "SELECT razon_social, anio, SUM(pasivos) AS pasivos\nFROM reportes\nWHERE departamento = 'Santander'\nGROUP BY razon_social, anio\nORDER BY anio, razon_social"
+  },
+  {
+   "id": "prueba-36",
+   "categoria": "evolucion",
+   "correcta": false,
+   "ms": 2192,
+   "tokens": 33,
+   "tokens_por_segundo": 16.8,
+   "producido": "SELECT razon_social, SUM(utilidad_operacional) AS margen_operacional FROM reportes WHERE sector = 'Electricidad y gas' GROUP BY nit, razon_social"
+  },
+  {
+   "id": "prueba-37",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": 11248,
+   "tokens": 171,
+   "tokens_por_segundo": 15.6,
+   "producido": "SELECT \n  (SUM(ingresos) FILTER (WHERE sector = 'Industria manufacturera' AND anio = 2025) - \n   SUM(ingresos) FILTER (WHERE sector = 'Industria manufacturera' AND anio = 2024)) AS diferencia_ingresos,\n  (SUM(utilidad_neta) FILTER (WHERE sector = 'Industria manufacturera' AND anio = 2025) - \n   SUM(utilidad_neta) FILTER (WHERE sector = 'Industria manufacturera' AND anio = 2024)) AS diferencia_utilidad_neta\nFROM reportes\nWHERE sector = 'Industria manufacturera'\n  AND anio IN (2024, 2025)"
+  },
+  {
+   "id": "prueba-38",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": 2395,
+   "tokens": 36,
+   "tokens_por_segundo": 16.3,
+   "producido": "SELECT departamento, SUM(ingresos) AS ventas\nFROM reportes\nWHERE anio = 2023\nGROUP BY departamento\nORDER BY ventas DESC"
+  },
+  {
+   "id": "prueba-39",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": 5610,
+   "tokens": 83,
+   "tokens_por_segundo": 15.3,
+   "producido": "SELECT sector, SUM(activos) AS activos_2022, SUM(activos) - LAG(SUM(activos)) OVER (PARTITION BY sector ORDER BY anio) AS crecimiento_activos\nFROM reportes\nWHERE anio IN (2021, 2022)\nGROUP BY sector, anio\nORDER BY sector, anio DESC"
+  },
+  {
+   "id": "prueba-40",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": null,
+   "tokens": 0,
+   "error": "BinderException: Binder Error: column \"ingresos\" must appear in the GROUP BY clause or must be part of an aggregate function."
+  },
+  {
+   "id": "prueba-41",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": 7666,
+   "tokens": 117,
+   "tokens_por_segundo": 15.9,
+   "producido": "SELECT nit, razon_social, anio, patrimonio,\n       LAG(patrimonio, 1, 0) OVER (PARTITION BY nit ORDER BY anio) AS patrimonio_anterior,\n       patrimonio - LAG(patrimonio, 1, 0) OVER (PARTITION BY nit ORDER BY anio) AS cambio_patrimonio\nFROM reportes\nWHERE sector IN ('Transporte y almacenamiento')\n  AND anio IN (2022, 2023, 2024)\nORDER BY nit, anio"
+  },
+  {
+   "id": "prueba-42",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": 5152,
+   "tokens": 76,
+   "tokens_por_segundo": 15.4,
+   "producido": "SELECT COUNT(*) AS empresas_2025, COUNT(*) AS empresas_2024\nFROM (\n    SELECT nit, anio\n    FROM reportes\n    WHERE sector = 'Alojamiento y comida'\n) AS empresas\nWHERE anio IN (2024, 2025)\nGROUP BY anio"
+  },
+  {
+   "id": "prueba-43",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": null,
+   "tokens": 0,
+   "error": "BinderException: Binder Error: column \"ingresos\" must appear in the GROUP BY clause or must be part of an aggregate function."
+  },
+  {
+   "id": "prueba-44",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": 9989,
+   "tokens": 141,
+   "tokens_por_segundo": 14.4,
+   "producido": "SELECT \n    anio,\n    SUM(utilidad_neta) / SUM(ingresos) AS margen_neto,\n    LAG(SUM(utilidad_neta) / SUM(ingresos)) OVER (PARTITION BY sector ORDER BY anio) AS margen_neto_anterior,\n    (SUM(utilidad_neta) / SUM(ingresos)) - LAG(SUM(utilidad_neta) / SUM(ingresos)) OVER (PARTITION BY sector ORDER BY anio) AS variacion_margen_neto\nFROM reportes\nWHERE sector = 'Comercio'\nGROUP BY anio, sector\nORDER BY anio"
+  },
+  {
+   "id": "prueba-45",
+   "categoria": "umbral",
+   "correcta": true,
+   "ms": 3053,
+   "tokens": 42,
+   "tokens_por_segundo": 14.8,
+   "producido": "SELECT COUNT(*) AS empresas FROM reportes WHERE ciudad = 'Bucaramanga' AND ingresos > 50000000000 AND anio = 2025"
+  },
+  {
+   "id": "prueba-46",
+   "categoria": "umbral",
+   "correcta": true,
+   "ms": 3130,
+   "tokens": 45,
+   "tokens_por_segundo": 15.7,
+   "producido": "SELECT COUNT(*) AS empresas_con_pérdidas\nFROM reportes\nWHERE sector = 'Transporte y almacenamiento'\n  AND anio = 2025\n  AND utilidad_neta < 0"
+  },
+  {
+   "id": "prueba-47",
+   "categoria": "umbral",
+   "correcta": true,
+   "ms": 4099,
+   "tokens": 59,
+   "tokens_por_segundo": 15.3,
+   "producido": "SELECT departamento, SUM(ingresos) AS total_ingresos\nFROM reportes\nWHERE anio = 2024\nGROUP BY departamento\nHAVING SUM(ingresos) > 20000000000000"
+  },
+  {
+   "id": "prueba-48",
+   "categoria": "umbral",
+   "correcta": true,
+   "ms": 5965,
+   "tokens": 89,
+   "tokens_por_segundo": 15.4,
+   "producido": "SELECT razon_social, SUM(utilidad_neta) AS utilidad_neta\nFROM reportes\nWHERE sector = 'Industria manufacturera'\n  AND departamento = 'Atlántico'\n  AND anio = 2025\nGROUP BY nit, razon_social\nHAVING SUM(utilidad_neta) > 100000000000\nORDER BY utilidad_neta DESC"
+  },
+  {
+   "id": "prueba-49",
+   "categoria": "umbral",
+   "correcta": false,
+   "ms": 4093,
+   "tokens": 62,
+   "tokens_por_segundo": 15.9,
+   "producido": "SELECT sector, SUM(utilidad_neta) / SUM(ingresos) AS margen_neto\nFROM reportes\nWHERE anio = 2023\nGROUP BY sector\nHAVING SUM(utilidad_neta) / SUM(ingresos) < 0.02"
+  },
+  {
+   "id": "prueba-50",
+   "categoria": "umbral",
+   "correcta": false,
+   "ms": 1509,
+   "tokens": 21,
+   "tokens_por_segundo": 16.0,
+   "producido": "SELECT COUNT(*) AS cantidad_companias_patrimonio_negativo FROM reportes WHERE patrimonio < 0"
+  },
+  {
+   "id": "prueba-51",
+   "categoria": "umbral",
+   "correcta": true,
+   "ms": 3154,
+   "tokens": 45,
+   "tokens_por_segundo": 15.3,
+   "producido": "SELECT departamento, COUNT(*) AS num_empresas\nFROM reportes\nWHERE anio = 2025\nGROUP BY departamento\nHAVING COUNT(*) < 50\nORDER BY num_empresas ASC"
+  },
+  {
+   "id": "prueba-52",
+   "categoria": "umbral",
+   "correcta": true,
+   "ms": 3595,
+   "tokens": 55,
+   "tokens_por_segundo": 16.4,
+   "producido": "SELECT sector, COUNT(*) AS cantidad_empresas\nFROM reportes\nWHERE anio = 2025\n  AND pasivos >= 500000000000\nGROUP BY sector\nORDER BY cantidad_empresas DESC"
+  },
+  {
+   "id": "prueba-53",
+   "categoria": "razon",
+   "correcta": true,
+   "ms": 2851,
+   "tokens": 41,
+   "tokens_por_segundo": 15.5,
+   "producido": "SELECT SUM(utilidad_neta) / SUM(patrimonio) AS roe\nFROM reportes\nWHERE sector = 'Financiero y seguros' AND anio = 2024"
+  },
+  {
+   "id": "prueba-54",
+   "categoria": "razon",
+   "correcta": true,
+   "ms": 3644,
+   "tokens": 55,
+   "tokens_por_segundo": 16.0,
+   "producido": "SELECT SUM(utilidad_bruta) / SUM(ingresos) AS margen_bruto\nFROM reportes\nWHERE sector = 'Comercio'\n  AND departamento = 'Norte de Santander'\n  AND anio = 2025"
+  },
+  {
+   "id": "prueba-55",
+   "categoria": "razon",
+   "correcta": true,
+   "ms": 2760,
+   "tokens": 42,
+   "tokens_por_segundo": 16.1,
+   "producido": "SELECT sector, SUM(utilidad_neta) / SUM(activos) AS roa FROM reportes WHERE anio = 2025 GROUP BY sector ORDER BY roa DESC LIMIT 5"
+  },
+  {
+   "id": "prueba-56",
+   "categoria": "razon",
+   "correcta": false,
+   "ms": null,
+   "tokens": 0,
+   "error": "BinderException: Binder Error: Referenced column \"margen_neto\" not found in FROM clause!"
+  },
+  {
+   "id": "prueba-57",
+   "categoria": "razon",
+   "correcta": true,
+   "ms": 3790,
+   "tokens": 53,
+   "tokens_por_segundo": 14.9,
+   "producido": "SELECT ROUND(SUM(pasivos) * 100.0 / SUM(activos), 2) AS porcentaje_deuda_activos\nFROM reportes\nWHERE departamento = 'Cesar' AND anio = 2025"
+  },
+  {
+   "id": "prueba-58",
+   "categoria": "razon",
+   "correcta": false,
+   "ms": 3358,
+   "tokens": 47,
+   "tokens_por_segundo": 14.7,
+   "producido": "SELECT departamento, SUM(utilidad_operacional) / SUM(ingresos) AS margen_operacional\nFROM reportes\nWHERE anio = 2022\nGROUP BY departamento\nORDER BY margen_operacional DESC"
+  },
+  {
+   "id": "prueba-59",
+   "categoria": "razon",
+   "correcta": true,
+   "ms": 3040,
+   "tokens": 43,
+   "tokens_por_segundo": 15.1,
+   "producido": "SELECT sector, SUM(pasivos) / SUM(activos) AS endeudamiento FROM reportes WHERE anio = 2025 GROUP BY sector ORDER BY endeudamiento ASC LIMIT 1"
+  },
+  {
+   "id": "prueba-60",
+   "categoria": "razon",
+   "correcta": false,
+   "ms": 2911,
+   "tokens": 40,
+   "tokens_por_segundo": 15.3,
+   "producido": "SELECT (SUM(utilidad_neta) * 100.0) / SUM(ingresos) AS margen_neto FROM reportes WHERE anio = 2025"
+  },
+  {
+   "id": "prueba-61",
+   "categoria": "empresa",
+   "correcta": false,
+   "ms": 1749,
+   "tokens": 26,
+   "tokens_por_segundo": 16.8,
+   "producido": "SELECT activos FROM reportes WHERE razon_social = 'CERREJÓN' AND anio = 2022"
+  },
+  {
+   "id": "prueba-62",
+   "categoria": "empresa",
+   "correcta": false,
+   "ms": 2671,
+   "tokens": 41,
+   "tokens_por_segundo": 16.4,
+   "producido": "SELECT razon_social, SUM(utilidad_neta) / SUM(ingresos) AS margen_neto FROM reportes WHERE razon_social = 'COLOMBINA' GROUP BY nit, razon_social"
+  },
+  {
+   "id": "prueba-63",
+   "categoria": "empresa",
+   "correcta": false,
+   "ms": 1983,
+   "tokens": 30,
+   "tokens_por_segundo": 17.2,
+   "producido": "SELECT razon_social, SUM(pasivos) AS deuda FROM reportes WHERE razon_social = 'BIOMAX' GROUP BY nit, razon_social"
+  },
+  {
+   "id": "prueba-64",
+   "categoria": "empresa",
+   "correcta": false,
+   "ms": 3912,
+   "tokens": 63,
+   "tokens_por_segundo": 16.9,
+   "producido": "SELECT razon_social, SUM(ingresos) AS ingresos, SUM(costo_ventas) AS costo_ventas, SUM(utilidad_neta) AS utilidad_neta\nFROM reportes\nWHERE razon_social = 'ALPINA' AND anio = 2024\nGROUP BY razon_social"
+  },
+  {
+   "id": "prueba-65",
+   "categoria": "empresa",
+   "correcta": false,
+   "ms": 3227,
+   "tokens": 51,
+   "tokens_por_segundo": 17.2,
+   "producido": "SELECT razon_social, SUM(ingresos) AS ingresos FROM reportes WHERE anio = 2024 AND razon_social IN ('OLIMPICA', 'CENCOSUD') GROUP BY razon_social ORDER BY ingresos DESC LIMIT 1"
+  },
+  {
+   "id": "prueba-66",
+   "categoria": "empresa",
+   "correcta": false,
+   "ms": 18396,
+   "tokens": 294,
+   "tokens_por_segundo": 16.2,
+   "producido": "SELECT razon_social, anio, ingresos,\n  CASE\n    WHEN anio = 2025 THEN\n      (SELECT SUM(ingresos) FROM reportes WHERE nit = (SELECT nit FROM reportes WHERE razon_social = 'COLOMBIANA DE COMERCIO' AND anio = 2025) LIMIT 1)\n    ELSE\n      (SELECT SUM(ingresos) FROM reportes WHERE nit = (SELECT nit FROM reportes WHERE razon_social = 'COLOMBIANA DE COMERCIO' AND anio = 2024) LIMIT 1)\n  END AS ingresos,\n  CASE\n    WHEN anio = 2025 THEN\n      (SELECT SUM(ingresos) FROM reportes WHERE nit = (SELECT nit FROM reportes WHERE razon_social = 'COLOMBIANA DE COMERCIO' AND anio = 2025) LIMIT 1) -\n      (SELECT SUM(ingresos) FROM reportes WHERE nit = (SELECT nit FROM reportes WHERE razon_social = 'COLOMBIANA DE COMERCIO' AND anio = 2024) LIMIT 1)\n    ELSE\n      NULL\n  END AS crecimiento_ingresos\nFROM reportes\nWHERE razon_social = 'COLOMBIANA DE COMERCIO'\nAND anio = 2025"
+  },
+  {
+   "id": "prueba-67",
+   "categoria": "combinada",
+   "correcta": false,
+   "ms": 3447,
+   "tokens": 53,
+   "tokens_por_segundo": 16.2,
+   "producido": "SELECT sector, SUM(ingresos) AS ingresos, SUM(utilidad_neta) / SUM(ingresos) AS margen_neto\nFROM reportes\nWHERE departamento = 'Antioquia'\nGROUP BY sector\nORDER BY ingresos DESC"
+  },
+  {
+   "id": "prueba-68",
+   "categoria": "combinada",
+   "correcta": false,
+   "ms": 11536,
+   "tokens": 179,
+   "tokens_por_segundo": 15.8,
+   "producido": "SELECT \n    anio,\n    SUM(activos) AS activos,\n    SUM(pasivos) AS pasivos,\n    SUM(patrimonio) AS patrimonio\nFROM reportes\nWHERE sector IN ('Transporte y almacenamiento', 'Electricidad y gas', 'Agua y saneamiento', 'Construcción', 'Comercio', 'Industria manufacturera', 'Agropecuario', 'Minas y petróleo', 'Alojamiento y comida', 'Información y comunicaciones', 'Financiero y seguros', 'Inmobiliario', 'Servicios profesionales', 'Servicios administrativos', 'Administración pública', 'Educación', 'Salud', 'Arte y entretenimiento', 'Otros servicios', 'Hogares', 'Organismos extraterritoriales')\nGROUP BY anio\nORDER BY anio"
+  },
+  {
+   "id": "prueba-69",
+   "categoria": "combinada",
+   "correcta": false,
+   "ms": 7162,
+   "tokens": 107,
+   "tokens_por_segundo": 15.4,
+   "producido": "SELECT anio,\n       SUM(CASE WHEN departamento = 'Antioquia' THEN utilidad_neta END) AS antioquia,\n       SUM(CASE WHEN departamento = 'Valle del Cauca' THEN utilidad_neta END) AS valle,\n       SUM(CASE WHEN departamento = 'Atlántico' THEN utilidad_neta END) AS atlantico\nFROM reportes\nWHERE anio BETWEEN 2021 AND 2025\nGROUP BY anio\nORDER BY anio"
+  },
+  {
+   "id": "prueba-70",
+   "categoria": "combinada",
+   "correcta": false,
+   "ms": 2488,
+   "tokens": 35,
+   "tokens_por_segundo": 15.2,
+   "producido": "SELECT departamento, sector, COUNT(*) AS num_empresas FROM reportes WHERE anio = 2025 GROUP BY departamento, sector ORDER BY num_empresas DESC"
+  },
+  {
+   "id": "prueba-71",
+   "categoria": "combinada",
+   "correcta": true,
+   "ms": 5216,
+   "tokens": 75,
+   "tokens_por_segundo": 15.0,
+   "producido": "SELECT razon_social, SUM(ingresos) AS ingresos\nFROM reportes\nWHERE grupo_niif = 'Pymes'\n  AND anio = 2025\n  AND departamento NOT IN ('Bogotá D. C.', 'Antioquia')\nGROUP BY nit, razon_social\nORDER BY ingresos DESC\nLIMIT 10"
+  },
+  {
+   "id": "prueba-72",
+   "categoria": "combinada",
+   "correcta": false,
+   "ms": null,
+   "tokens": 0,
+   "error": "BinderException: Binder Error: Values list \"r\" does not have a column named \"ute\""
+  },
+  {
+   "id": "prueba-73",
+   "categoria": "fuera",
+   "correcta": true,
+   "ms": 602,
+   "tokens": 6,
+   "tokens_por_segundo": 14.9,
+   "producido": "SIN_RESPUESTA"
+  },
+  {
+   "id": "prueba-74",
+   "categoria": "fuera",
+   "correcta": true,
+   "ms": 592,
+   "tokens": 6,
+   "tokens_por_segundo": 17.5,
+   "producido": "SIN_RESPUESTA"
+  },
+  {
+   "id": "prueba-75",
+   "categoria": "fuera",
+   "correcta": true,
+   "ms": 568,
+   "tokens": 6,
+   "tokens_por_segundo": 17.0,
+   "producido": "SIN_RESPUESTA"
+  },
+  {
+   "id": "prueba-76",
+   "categoria": "fuera",
+   "correcta": true,
+   "ms": 533,
+   "tokens": 6,
+   "tokens_por_segundo": 17.5,
+   "producido": "SIN_RESPUESTA"
+  },
+  {
+   "id": "prueba-77",
+   "categoria": "fuera",
+   "correcta": true,
+   "ms": 561,
+   "tokens": 6,
+   "tokens_por_segundo": 16.2,
+   "producido": "SIN_RESPUESTA"
+  },
+  {
+   "id": "prueba-78",
+   "categoria": "fuera",
+   "correcta": true,
+   "ms": 576,
+   "tokens": 6,
+   "tokens_por_segundo": 16.4,
+   "producido": "SIN_RESPUESTA"
+  },
+  {
+   "id": "prueba-79",
+   "categoria": "fuera",
+   "correcta": true,
+   "ms": 549,
+   "tokens": 6,
+   "tokens_por_segundo": 17.3,
+   "producido": "SIN_RESPUESTA"
+  },
+  {
+   "id": "prueba-80",
+   "categoria": "fuera",
+   "correcta": true,
+   "ms": 567,
+   "tokens": 6,
+   "tokens_por_segundo": 16.2,
+   "producido": "SIN_RESPUESTA"
+  }
+ ]
+}

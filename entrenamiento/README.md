@@ -16,7 +16,7 @@ Dos ajustes salieron de medir el modelo a mitad de camino:
 
 | Qué fallaba | Causa | Corrección |
 |---|---|---|
-| Respondía todo, también lo que no está en los datos | Solo el 7 % de los ejemplos eran ajenos | Se subió la cantidad y la variedad de preguntas fuera de alcance |
+| Respondía todo, también lo que no está en los datos | Había muy pocos ejemplos ajenos a los datos | Se subió la cantidad y la variedad de preguntas fuera de alcance |
 | Rechazaba 24 de 100 preguntas sencillas, como «¿Cuántas empresas hay en Pasto?» | «¿Cuántas empresas hay en Perú?» estaba en los ejemplos, pero casi nunca su par válido | `directa`: preguntas cortas con municipios, empresas y años que sí están |
 
 ## 2. Entrenar
@@ -35,7 +35,7 @@ LoRA de rango 16 sobre atención, atención lineal y MLP: 10,8 millones de pará
 
 El estado se guarda cada 20 pasos. Si la corrida se corta, la misma orden sigue donde quedó.
 
-El modelo publicado se entrenó en cuatro tramos, a medida que crecía el generador: unos 710 pasos de 16 ejemplos, cerca de 75 minutos en la gráfica integrada de un portátil (Radeon 760M). `--desde` continúa a partir de los pesos de otro tramo. Un quinto tramo mejoraba unas preguntas y dañaba otras, y se descartó.
+El modelo publicado se entrenó en cuatro tramos, a medida que crecía el generador: unos 720 pasos de 16 ejemplos, cerca de 75 minutos en la gráfica integrada de un portátil (Radeon 760M). `--desde` continúa a partir de los pesos de otro tramo. Un quinto tramo mejoraba unas preguntas y dañaba otras, y se descartó.
 
 En gráficas AMD con Windows se usó la versión de PyTorch con ROCm para la serie `gfx110X`, que incluye las integradas Radeon 760M y 780M.
 

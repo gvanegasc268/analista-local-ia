@@ -14,16 +14,21 @@ Funciona con datos públicos reales: los estados financieros de 2021 a 2025 de *
 
 Una respuesta cuenta como correcta solo si, ejecutada contra la base, da el mismo resultado que la consulta de referencia.
 
-| Preguntas | Aciertos |
-|---|---|
-| 100 reservadas, medidas una sola vez con todo ya fijo | **94** |
-| 120 sencillas con empresas y municipios que no se usaron para entrenar | **113** |
+| Modelo | En disco | 100 preguntas reservadas | 120 con nombres nuevos | Tiempo por pregunta |
+|---|---|---|---|---|
+| **Especializado, 0,8B** | **547 MB** | **94** | **113** | **0,6 s** |
+| Qwen3.5-4B | 2,7 GB | 70 | 74 | 3,6 s |
+| Qwen3.5-2B | 1,3 GB | 55 | | 2,0 s |
+| Qwen3.5-0.8B, antes del ajuste | 0,5 GB | 7 | | 1,5 s |
 
-Tarda 0,6 segundos por pregunta (mediana) en un portátil sin tarjeta gráfica dedicada: Ryzen 5 8640HS con la Radeon 760M integrada.
+- **100 reservadas:** variadas, y 20 de ellas siguen una conversación. El especializado se midió una sola vez, con todo ya fijo.
+- **120 con nombres nuevos:** sencillas, con empresas y municipios que no se usaron para entrenar.
+- **Tiempo:** mediana en un portátil sin tarjeta gráfica dedicada, un Ryzen 5 8640HS con la Radeon 760M integrada.
+- Los modelos generales reciben en cada pregunta el prompt completo, con métricas, reglas y ejemplos.
 
-<!-- comparacion -->
+El plan también ayuda a un modelo general. En las 80 preguntas sueltas, el de 4B acierta 43 si escribe el SQL y 56 si llena el plan. El especializado acierta 76.
 
-Las seis que falla, tal como quedaron en `evaluacion/resultados/`:
+Las seis que falla el especializado, tal como quedaron en `evaluacion/resultados/`:
 
 - Confunde el nombre: toma «los pasivos de Santander» por una empresa y «activos de Cerrejón» por una ciudad.
 - Pierde un matiz: «de cada 100 pesos vendidos, ¿cuánto queda?» pide el margen y devuelve la utilidad.
