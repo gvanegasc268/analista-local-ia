@@ -1,0 +1,925 @@
+{
+ "modelo": "Qwen3.5-2B-Q4_K_M",
+ "modo": "plan",
+ "conjunto": "prueba",
+ "preguntas": 100,
+ "correctas": 55,
+ "acierto": 0.55,
+ "por_categoria": {
+  "total": "8/8",
+  "filtro": "5/10",
+  "ranking": "6/10",
+  "evolucion": "7/8",
+  "variacion": "4/8",
+  "umbral": "0/8",
+  "razon": "3/8",
+  "empresa": "3/6",
+  "combinada": "1/6",
+  "fuera": "7/8",
+  "seguimiento": "11/20"
+ },
+ "ms_mediana": 1959,
+ "ms_p95": 3582,
+ "tokens_por_segundo": 42.9,
+ "casos": [
+  {
+   "id": "prueba-01",
+   "categoria": "total",
+   "correcta": true,
+   "ms": 5967,
+   "tokens": 58,
+   "tokens_por_segundo": 24.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"anios\":[2024],\"orden\":{\"metrica\":\"utilidad_neta\"}}"
+  },
+  {
+   "id": "prueba-02",
+   "categoria": "total",
+   "correcta": true,
+   "ms": 931,
+   "tokens": 35,
+   "tokens_por_segundo": 44.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"patrimonio\"],\"anios\":[2025]}"
+  },
+  {
+   "id": "prueba-03",
+   "categoria": "total",
+   "correcta": true,
+   "ms": 924,
+   "tokens": 35,
+   "tokens_por_segundo": 43.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"pasivos\"],\"anios\":[2023]}"
+  },
+  {
+   "id": "prueba-04",
+   "categoria": "total",
+   "correcta": true,
+   "ms": 1561,
+   "tokens": 60,
+   "tokens_por_segundo": 42.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"gastos_administracion\"],\"anios\":[2022],\"orden\":{\"metrica\":\"gastos_administracion\"}}"
+  },
+  {
+   "id": "prueba-05",
+   "categoria": "total",
+   "correcta": true,
+   "ms": 1058,
+   "tokens": 36,
+   "tokens_por_segundo": 41.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"anios\":[2021]}"
+  },
+  {
+   "id": "prueba-06",
+   "categoria": "total",
+   "correcta": true,
+   "ms": 1230,
+   "tokens": 43,
+   "tokens_por_segundo": 39.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"efectivo\"],\"anios\":[2024],\"limite\":1}"
+  },
+  {
+   "id": "prueba-07",
+   "categoria": "total",
+   "correcta": true,
+   "ms": 1585,
+   "tokens": 58,
+   "tokens_por_segundo": 40.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"costo_ventas\"],\"anios\":[2025],\"orden\":{\"metrica\":\"costo_ventas\"}}"
+  },
+  {
+   "id": "prueba-08",
+   "categoria": "total",
+   "correcta": true,
+   "ms": 1039,
+   "tokens": 38,
+   "tokens_por_segundo": 42.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"costos_financieros\"],\"anios\":[2023]}"
+  },
+  {
+   "id": "prueba-09",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": 2454,
+   "tokens": 96,
+   "tokens_por_segundo": 42.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Boyacá\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-10",
+   "categoria": "filtro",
+   "correcta": true,
+   "ms": 1836,
+   "tokens": 69,
+   "tokens_por_segundo": 42.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Salud\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "prueba-11",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": 2412,
+   "tokens": 96,
+   "tokens_por_segundo": 42.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Inmobiliario\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-12",
+   "categoria": "filtro",
+   "correcta": true,
+   "ms": 2304,
+   "tokens": 95,
+   "tokens_por_segundo": 43.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"pasivos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Meta\"]},{\"campo\":\"sector\",\"valores\":[\"Minas y petróleo\"]}],\"anios\":[2022]}"
+  },
+  {
+   "id": "prueba-13",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": 1990,
+   "tokens": 71,
+   "tokens_por_segundo": 37.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2023]}"
+  },
+  {
+   "id": "prueba-14",
+   "categoria": "filtro",
+   "correcta": true,
+   "ms": 1980,
+   "tokens": 74,
+   "tokens_por_segundo": 42.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"filtros\":[{\"campo\":\"grupo_niif\",\"valores\":[\"Plenas\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "prueba-15",
+   "categoria": "filtro",
+   "correcta": true,
+   "ms": 1791,
+   "tokens": 73,
+   "tokens_por_segundo": 43.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"actividad\",\"valores\":[\"aves de corral\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "prueba-16",
+   "categoria": "filtro",
+   "correcta": true,
+   "ms": 2053,
+   "tokens": 79,
+   "tokens_por_segundo": 42.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"cartera\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Antioquia\",\"Valle del Cauca\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "prueba-17",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": 2388,
+   "tokens": 98,
+   "tokens_por_segundo": 43.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Valle del Cauca\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-18",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": null,
+   "tokens": 0,
+   "error": "NombreNoEncontrado: No encontré ninguna empresa llamada «Banco de la República»."
+  },
+  {
+   "id": "prueba-19",
+   "categoria": "ranking",
+   "correcta": true,
+   "ms": 2722,
+   "tokens": 110,
+   "tokens_por_segundo": 42.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Financiero y seguros\"]}],\"orden\":{\"metrica\":\"utilidad_neta\"},\"limite\":5}"
+  },
+  {
+   "id": "prueba-20",
+   "categoria": "ranking",
+   "correcta": true,
+   "ms": 1455,
+   "tokens": 56,
+   "tokens_por_segundo": 43.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"agrupar_por\":[\"departamento\"],\"orden\":{\"metrica\":\"numero_empresas\"}}"
+  },
+  {
+   "id": "prueba-21",
+   "categoria": "ranking",
+   "correcta": true,
+   "ms": 2245,
+   "tokens": 84,
+   "tokens_por_segundo": 40.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Tolima\"]}],\"orden\":{\"metrica\":\"activos\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-22",
+   "categoria": "ranking",
+   "correcta": true,
+   "ms": 2941,
+   "tokens": 119,
+   "tokens_por_segundo": 43.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"cartera\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Comercio\"]}],\"anios\":[2023],\"orden\":{\"metrica\":\"cartera\"},\"limite\":15}"
+  },
+  {
+   "id": "prueba-23",
+   "categoria": "ranking",
+   "correcta": false,
+   "ms": 3227,
+   "tokens": 131,
+   "tokens_por_segundo": 41.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\",\"Cauca\",\"Cesar\",\"Córdoba\",\"Cundinamarca\",\"Guainía\"]}],\"anios\":[2023],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":8}"
+  },
+  {
+   "id": "prueba-24",
+   "categoria": "ranking",
+   "correcta": false,
+   "ms": 1352,
+   "tokens": 53,
+   "tokens_por_segundo": 43.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"patrimonio\"],\"agrupar_por\":[\"sector\"],\"orden\":{\"metrica\":\"patrimonio\",\"direccion\":\"asc\"}}"
+  },
+  {
+   "id": "prueba-25",
+   "categoria": "ranking",
+   "correcta": false,
+   "ms": 2873,
+   "tokens": 121,
+   "tokens_por_segundo": 43.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Comercio\"]}],\"anios\":[2024],\"orden\":{\"metrica\":\"utilidad_neta\",\"direccion\":\"asc\"},\"limite\":10}"
+  },
+  {
+   "id": "prueba-26",
+   "categoria": "ranking",
+   "correcta": true,
+   "ms": 2407,
+   "tokens": 97,
+   "tokens_por_segundo": 42.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"inventarios\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Construcción\"]}],\"anios\":[2022],\"orden\":{\"metrica\":\"inventarios\"},\"limite\":4}"
+  },
+  {
+   "id": "prueba-27",
+   "categoria": "ranking",
+   "correcta": true,
+   "ms": 2115,
+   "tokens": 86,
+   "tokens_por_segundo": 43.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_bruta\"],\"agrupar_por\":[\"departamento\"],\"anios\":[2021],\"orden\":{\"metrica\":\"utilidad_bruta\"},\"limite\":3}"
+  },
+  {
+   "id": "prueba-28",
+   "categoria": "ranking",
+   "correcta": false,
+   "ms": 3080,
+   "tokens": 124,
+   "tokens_por_segundo": 42.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Valle del Cauca\"]},{\"campo\":\"sector\",\"valores\":[\"Agropecuario\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-29",
+   "categoria": "evolucion",
+   "correcta": true,
+   "ms": 2224,
+   "tokens": 91,
+   "tokens_por_segundo": 43.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"agrupar_por\":[\"anio\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Educación\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-30",
+   "categoria": "evolucion",
+   "correcta": true,
+   "ms": 2347,
+   "tokens": 93,
+   "tokens_por_segundo": 42.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"agrupar_por\":[\"anio\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Magdalena\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-31",
+   "categoria": "evolucion",
+   "correcta": true,
+   "ms": 2431,
+   "tokens": 94,
+   "tokens_por_segundo": 41.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Primax\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-32",
+   "categoria": "evolucion",
+   "correcta": true,
+   "ms": 2275,
+   "tokens": 93,
+   "tokens_por_segundo": 43.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"endeudamiento\"],\"agrupar_por\":[\"anio\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Construcción\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-33",
+   "categoria": "evolucion",
+   "correcta": false,
+   "ms": 1914,
+   "tokens": 70,
+   "tokens_por_segundo": 39.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_operacional\"],\"anios\":[2023,2024,2025],\"orden\":{\"metrica\":\"utilidad_operacional\"}}"
+  },
+  {
+   "id": "prueba-34",
+   "categoria": "evolucion",
+   "correcta": true,
+   "ms": 2505,
+   "tokens": 94,
+   "tokens_por_segundo": 41.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"anio\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Olímpica\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-35",
+   "categoria": "evolucion",
+   "correcta": true,
+   "ms": 2368,
+   "tokens": 93,
+   "tokens_por_segundo": 42.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"pasivos\"],\"agrupar_por\":[\"anio\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Santander\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-36",
+   "categoria": "evolucion",
+   "correcta": true,
+   "ms": 2592,
+   "tokens": 98,
+   "tokens_por_segundo": 41.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"margen_operacional\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Electricidad y gas\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-37",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": 2031,
+   "tokens": 80,
+   "tokens_por_segundo": 42.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_operacional\"],\"anios\":[2025,2024],\"variacion\":true,\"orden\":{\"metrica\":\"utilidad_operacional\"}}"
+  },
+  {
+   "id": "prueba-38",
+   "categoria": "variacion",
+   "correcta": true,
+   "ms": 1513,
+   "tokens": 61,
+   "tokens_por_segundo": 43.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"departamento\"],\"anios\":[2023],\"variacion\":true,\"orden\":{\"metrica\":\"ingresos\"}}"
+  },
+  {
+   "id": "prueba-39",
+   "categoria": "variacion",
+   "correcta": true,
+   "ms": 1396,
+   "tokens": 53,
+   "tokens_por_segundo": 43.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"agrupar_por\":[\"sector\"],\"anios\":[2022],\"variacion\":true}"
+  },
+  {
+   "id": "prueba-40",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": 2990,
+   "tokens": 118,
+   "tokens_por_segundo": 42.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Huila\"]}],\"anios\":[2024],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "prueba-41",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": 1693,
+   "tokens": 60,
+   "tokens_por_segundo": 43.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"patrimonio\"],\"agrupar_por\":[\"departamento\"],\"anios\":[2022,2024],\"variacion\":true}"
+  },
+  {
+   "id": "prueba-42",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": 2224,
+   "tokens": 81,
+   "tokens_por_segundo": 38.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Transporte y almacenamiento\",\"Alojamiento y comida\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "prueba-43",
+   "categoria": "variacion",
+   "correcta": true,
+   "ms": 1990,
+   "tokens": 83,
+   "tokens_por_segundo": 43.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"sector\"],\"anios\":[2024],\"variacion\":true,\"orden\":{\"metrica\":\"ingresos\",\"direccion\":\"asc\"}}"
+  },
+  {
+   "id": "prueba-44",
+   "categoria": "variacion",
+   "correcta": true,
+   "ms": 2364,
+   "tokens": 80,
+   "tokens_por_segundo": 40.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"margen_neto\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Comercio\"]}],\"anios\":[2024],\"variacion\":true}"
+  },
+  {
+   "id": "prueba-45",
+   "categoria": "umbral",
+   "correcta": false,
+   "ms": 3548,
+   "tokens": 130,
+   "tokens_por_segundo": 38.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Bolívar\",\"Caldas\",\"Cauca\",\"Cesar\",\"Chocó\"]}],\"anios\":[2021,2022,2023,2024,2025],\"limite\":1}"
+  },
+  {
+   "id": "prueba-46",
+   "categoria": "umbral",
+   "correcta": false,
+   "ms": 1900,
+   "tokens": 72,
+   "tokens_por_segundo": 42.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Transporte y almacenamiento\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "prueba-47",
+   "categoria": "umbral",
+   "correcta": false,
+   "ms": 3582,
+   "tokens": 149,
+   "tokens_por_segundo": 43.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\",\"Cauca\",\"Cesar\",\"Córdoba\",\"Cundinamarca\",\"Guainía\"]}],\"anios\":[2024],\"umbrales\":[{\"metrica\":\"ingresos\",\"operador\":\">\",\"valor\":20.0,\"unidad\":\"millones\"}]}"
+  },
+  {
+   "id": "prueba-48",
+   "categoria": "umbral",
+   "correcta": false,
+   "ms": 5202,
+   "tokens": 219,
+   "tokens_por_segundo": 43.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Atlántico\"]},{\"campo\":\"sector\",\"valores\":[\"Industria manufacturera\"]}],\"anios\":[2021,2022,2023,2024,2025],\"umbrales\":[{\"metrica\":\"utilidad_neta\",\"operador\":\">\",\"valor\":100.0,\"unidad\":\"millones\"}],\"orden\":{\"metrica\":\"utilidad_neta\"},\"limite\":100}"
+  },
+  {
+   "id": "prueba-49",
+   "categoria": "umbral",
+   "correcta": false,
+   "ms": 4621,
+   "tokens": 182,
+   "tokens_por_segundo": 41.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"margen_neto\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\",\"Cauca\",\"Cesar\",\"Huila\",\"Nariño\",\"Norte de Santander\"]}],\"anios\":[2023],\"umbrales\":[{\"metrica\":\"margen_neto\",\"operador\":\"<\",\"valor\":2.0,\"unidad\":\"porcentaje\"}],\"orden\":{\"metrica\":\"margen_neto\",\"direccion\":\"asc\"}}"
+  },
+  {
+   "id": "prueba-50",
+   "categoria": "umbral",
+   "correcta": false,
+   "ms": 2700,
+   "tokens": 105,
+   "tokens_por_segundo": 40.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"patrimonio\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\",\"Cauca\",\"Nariño\",\"Antioquia\",\"Quindío\",\"Cesar\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-51",
+   "categoria": "umbral",
+   "correcta": false,
+   "ms": 2425,
+   "tokens": 95,
+   "tokens_por_segundo": 41.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\",\"Cauca\",\"Cesar\",\"Córdoba\",\"Cundinamarca\",\"Guainía\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "prueba-52",
+   "categoria": "umbral",
+   "correcta": false,
+   "ms": 5005,
+   "tokens": 207,
+   "tokens_por_segundo": 42.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\",\"Cesar\",\"Córdoba\",\"Cundinamarca\",\"Huila\",\"Magdalena\"]}],\"anios\":[2021,2022,2023,2024,2025],\"umbrales\":[{\"metrica\":\"pasivos\",\"operador\":\">\",\"valor\":500.0,\"unidad\":\"millones\"}],\"orden\":{\"metrica\":\"numero_empresas\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-53",
+   "categoria": "razon",
+   "correcta": true,
+   "ms": 1876,
+   "tokens": 71,
+   "tokens_por_segundo": 42.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"roe\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Financiero y seguros\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "prueba-54",
+   "categoria": "razon",
+   "correcta": false,
+   "ms": 3028,
+   "tokens": 124,
+   "tokens_por_segundo": 43.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"margen_bruto\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Comercio\"]},{\"campo\":\"departamento\",\"valores\":[\"Norte de Santander\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-55",
+   "categoria": "razon",
+   "correcta": true,
+   "ms": 1731,
+   "tokens": 69,
+   "tokens_por_segundo": 43.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"roa\"],\"agrupar_por\":[\"sector\"],\"orden\":{\"metrica\":\"roa\"},\"limite\":5}"
+  },
+  {
+   "id": "prueba-56",
+   "categoria": "razon",
+   "correcta": false,
+   "ms": 3009,
+   "tokens": 124,
+   "tokens_por_segundo": 42.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"razon_corriente\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]},{\"campo\":\"sector\",\"valores\":[\"Construcción\"]},{\"campo\":\"actividad\",\"valores\":[\"construcción\"]}],\"anios\":[2021]}"
+  },
+  {
+   "id": "prueba-57",
+   "categoria": "razon",
+   "correcta": false,
+   "ms": 2419,
+   "tokens": 99,
+   "tokens_por_segundo": 44.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"endeudamiento\",\"activos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Cesar\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-58",
+   "categoria": "razon",
+   "correcta": true,
+   "ms": 1236,
+   "tokens": 50,
+   "tokens_por_segundo": 43.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"margen_operacional\"],\"agrupar_por\":[\"departamento\"],\"anios\":[2022]}"
+  },
+  {
+   "id": "prueba-59",
+   "categoria": "razon",
+   "correcta": false,
+   "ms": 1428,
+   "tokens": 55,
+   "tokens_por_segundo": 43.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"endeudamiento\"],\"agrupar_por\":[\"sector\"],\"orden\":{\"metrica\":\"endeudamiento\",\"direccion\":\"asc\"}}"
+  },
+  {
+   "id": "prueba-60",
+   "categoria": "razon",
+   "correcta": false,
+   "ms": 1604,
+   "tokens": 60,
+   "tokens_por_segundo": 41.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"margen_neto\"],\"anios\":[2025],\"orden\":{\"metrica\":\"margen_neto\"}}"
+  },
+  {
+   "id": "prueba-61",
+   "categoria": "empresa",
+   "correcta": true,
+   "ms": 1718,
+   "tokens": 71,
+   "tokens_por_segundo": 44.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Cerrejón\"]}],\"anios\":[2022]}"
+  },
+  {
+   "id": "prueba-62",
+   "categoria": "empresa",
+   "correcta": false,
+   "ms": 2328,
+   "tokens": 97,
+   "tokens_por_segundo": 44.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"margen_neto\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Colombina\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-63",
+   "categoria": "empresa",
+   "correcta": false,
+   "ms": 2393,
+   "tokens": 94,
+   "tokens_por_segundo": 43.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"pasivos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Biomax\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-64",
+   "categoria": "empresa",
+   "correcta": true,
+   "ms": 2271,
+   "tokens": 93,
+   "tokens_por_segundo": 43.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\",\"costo_ventas\",\"utilidad_neta\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Alpina\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "prueba-65",
+   "categoria": "empresa",
+   "correcta": false,
+   "ms": 1916,
+   "tokens": 77,
+   "tokens_por_segundo": 43.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Olímpica\",\"Cencosud\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "prueba-66",
+   "categoria": "empresa",
+   "correcta": true,
+   "ms": 1955,
+   "tokens": 80,
+   "tokens_por_segundo": 44.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Colombiana de Comercio\"]}],\"anios\":[2025],\"variacion\":true}"
+  },
+  {
+   "id": "prueba-67",
+   "categoria": "combinada",
+   "correcta": false,
+   "ms": 2452,
+   "tokens": 101,
+   "tokens_por_segundo": 43.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\",\"margen_neto\"],\"agrupar_por\":[\"sector\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Antioquia\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-68",
+   "categoria": "combinada",
+   "correcta": false,
+   "ms": 1963,
+   "tokens": 81,
+   "tokens_por_segundo": 44.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\",\"pasivos\",\"patrimonio\"],\"agrupar_por\":[\"anio\",\"sector\"],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-69",
+   "categoria": "combinada",
+   "correcta": false,
+   "ms": 2900,
+   "tokens": 120,
+   "tokens_por_segundo": 43.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"anio\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Antioquia\",\"Valle del Cauca\",\"Atlántico\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-70",
+   "categoria": "combinada",
+   "correcta": true,
+   "ms": 1357,
+   "tokens": 51,
+   "tokens_por_segundo": 42.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"agrupar_por\":[\"departamento\",\"sector\"],\"anios\":[2025]}"
+  },
+  {
+   "id": "prueba-71",
+   "categoria": "combinada",
+   "correcta": false,
+   "ms": 4858,
+   "tokens": 198,
+   "tokens_por_segundo": 42.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Amazonas\",\"Arauca\",\"Atlántico\",\"Bolívar\",\"Boyacá\",\"Casanare\"]},{\"campo\":\"sector\",\"valores\":[\"Agropecuario\",\"Minas y petróleo\",\"Industria manufacturera\",\"Comercio\",\"Transporte y almacenamiento\",\"Alojamiento y comida\"]}],\"anios\":[2021,2022,2023,2024,2025],\"limite\":10}"
+  },
+  {
+   "id": "prueba-72",
+   "categoria": "combinada",
+   "correcta": false,
+   "ms": 3255,
+   "tokens": 134,
+   "tokens_por_segundo": 43.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"roe\",\"endeudamiento\",\"ingresos\"],\"agrupar_por\":[\"departamento\",\"ciudad\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Comercio\"]}],\"anios\":[2021,2022,2023,2024,2025],\"orden\":{\"metrica\":\"roe\"},\"limite\":6}"
+  },
+  {
+   "id": "prueba-73",
+   "categoria": "fuera",
+   "correcta": true,
+   "ms": 576,
+   "tokens": 18,
+   "tokens_por_segundo": 42.4,
+   "producido": "{\"alcance\":\"fuera_de_alcance\"}"
+  },
+  {
+   "id": "prueba-74",
+   "categoria": "fuera",
+   "correcta": true,
+   "ms": 501,
+   "tokens": 18,
+   "tokens_por_segundo": 44.0,
+   "producido": "{\"alcance\":\"fuera_de_alcance\"}"
+  },
+  {
+   "id": "prueba-75",
+   "categoria": "fuera",
+   "correcta": true,
+   "ms": 572,
+   "tokens": 18,
+   "tokens_por_segundo": 42.6,
+   "producido": "{\"alcance\":\"fuera_de_alcance\"}"
+  },
+  {
+   "id": "prueba-76",
+   "categoria": "fuera",
+   "correcta": false,
+   "ms": 2029,
+   "tokens": 80,
+   "tokens_por_segundo": 41.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"anios\":[2021,2022,2023,2024,2025],\"orden\":{\"metrica\":\"ingresos\"}}"
+  },
+  {
+   "id": "prueba-77",
+   "categoria": "fuera",
+   "correcta": true,
+   "ms": 516,
+   "tokens": 18,
+   "tokens_por_segundo": 43.1,
+   "producido": "{\"alcance\":\"fuera_de_alcance\"}"
+  },
+  {
+   "id": "prueba-78",
+   "categoria": "fuera",
+   "correcta": true,
+   "ms": 556,
+   "tokens": 18,
+   "tokens_por_segundo": 42.0,
+   "producido": "{\"alcance\":\"fuera_de_alcance\"}"
+  },
+  {
+   "id": "prueba-79",
+   "categoria": "fuera",
+   "correcta": true,
+   "ms": 589,
+   "tokens": 18,
+   "tokens_por_segundo": 43.5,
+   "producido": "{\"alcance\":\"fuera_de_alcance\"}"
+  },
+  {
+   "id": "prueba-80",
+   "categoria": "fuera",
+   "correcta": true,
+   "ms": 506,
+   "tokens": 18,
+   "tokens_por_segundo": 44.0,
+   "producido": "{\"alcance\":\"fuera_de_alcance\"}"
+  },
+  {
+   "id": "prueba-81",
+   "categoria": "seguimiento",
+   "correcta": true,
+   "ms": 1285,
+   "tokens": 47,
+   "tokens_por_segundo": 43.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Comercio\"]}],\"anios\":[2021]}"
+  },
+  {
+   "id": "prueba-82",
+   "categoria": "seguimiento",
+   "correcta": true,
+   "ms": 1302,
+   "tokens": 46,
+   "tokens_por_segundo": 42.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"roe\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Atlántico\"]}],\"anios\":[2023]}"
+  },
+  {
+   "id": "prueba-83",
+   "categoria": "seguimiento",
+   "correcta": true,
+   "ms": 2236,
+   "tokens": 85,
+   "tokens_por_segundo": 43.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Valle del Cauca\"]}],\"anios\":[2025],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":10}"
+  },
+  {
+   "id": "prueba-84",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1297,
+   "tokens": 47,
+   "tokens_por_segundo": 43.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Salud\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "prueba-85",
+   "categoria": "seguimiento",
+   "correcta": true,
+   "ms": 1332,
+   "tokens": 48,
+   "tokens_por_segundo": 43.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Postobón\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "prueba-86",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1723,
+   "tokens": 61,
+   "tokens_por_segundo": 42.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"anio\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Bavaria\",\"Postobón\"]}],\"anios\":[2023]}"
+  },
+  {
+   "id": "prueba-87",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 919,
+   "tokens": 28,
+   "tokens_por_segundo": 41.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"anios\":[2024]}"
+  },
+  {
+   "id": "prueba-88",
+   "categoria": "seguimiento",
+   "correcta": true,
+   "ms": 1279,
+   "tokens": 43,
+   "tokens_por_segundo": 42.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"margen_neto\",\"ingresos\"],\"agrupar_por\":[\"sector\"],\"anios\":[2025]}"
+  },
+  {
+   "id": "prueba-89",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1147,
+   "tokens": 36,
+   "tokens_por_segundo": 41.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"agrupar_por\":[\"ciudad\"],\"anios\":[2025]}"
+  },
+  {
+   "id": "prueba-90",
+   "categoria": "seguimiento",
+   "correcta": true,
+   "ms": 2096,
+   "tokens": 81,
+   "tokens_por_segundo": 43.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"razon_corriente\"],\"agrupar_por\":[\"anio\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Educación\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-91",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1690,
+   "tokens": 63,
+   "tokens_por_segundo": 43.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"empresa\"],\"anios\":[2025],\"orden\":{\"metrica\":\"utilidad_neta\",\"direccion\":\"asc\"},\"limite\":5}"
+  },
+  {
+   "id": "prueba-92",
+   "categoria": "seguimiento",
+   "correcta": true,
+   "ms": 1818,
+   "tokens": 62,
+   "tokens_por_segundo": 40.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"anios\":[2024],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":15}"
+  },
+  {
+   "id": "prueba-93",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1631,
+   "tokens": 57,
+   "tokens_por_segundo": 42.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"sector\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Minas y petróleo\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "prueba-94",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 2282,
+   "tokens": 89,
+   "tokens_por_segundo": 43.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Inmobiliario\"]},{\"campo\":\"departamento\",\"valores\":[\"Bolívar\"]}],\"anios\":[2021,2022,2023,2024,2025]}"
+  },
+  {
+   "id": "prueba-95",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1442,
+   "tokens": 49,
+   "tokens_por_segundo": 42.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"cartera\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Industria manufacturera\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "prueba-96",
+   "categoria": "seguimiento",
+   "correcta": true,
+   "ms": 1558,
+   "tokens": 59,
+   "tokens_por_segundo": 43.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"agrupar_por\":[\"empresa\"],\"anios\":[2025],\"orden\":{\"metrica\":\"activos\"},\"limite\":5}"
+  },
+  {
+   "id": "prueba-97",
+   "categoria": "seguimiento",
+   "correcta": true,
+   "ms": 1440,
+   "tokens": 48,
+   "tokens_por_segundo": 43.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Nariño\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "prueba-98",
+   "categoria": "seguimiento",
+   "correcta": true,
+   "ms": 580,
+   "tokens": 13,
+   "tokens_por_segundo": 40.8,
+   "producido": "{\"alcance\":\"fuera_de_alcance\"}"
+  },
+  {
+   "id": "prueba-99",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1382,
+   "tokens": 49,
+   "tokens_por_segundo": 42.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Ecopetrol\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "prueba-100",
+   "categoria": "seguimiento",
+   "correcta": true,
+   "ms": 524,
+   "tokens": 13,
+   "tokens_por_segundo": 43.1,
+   "producido": "{\"alcance\":\"fuera_de_alcance\"}"
+  }
+ ]
+}

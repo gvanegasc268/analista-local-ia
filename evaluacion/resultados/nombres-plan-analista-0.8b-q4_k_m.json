@@ -1,0 +1,1096 @@
+{
+ "modelo": "analista-0.8b-q4_k_m",
+ "modo": "plan",
+ "conjunto": "nombres",
+ "preguntas": 120,
+ "correctas": 113,
+ "acierto": 0.942,
+ "por_categoria": {
+  "empresa nueva": "60/60",
+  "municipio nuevo": "53/60"
+ },
+ "ms_mediana": 581,
+ "ms_p95": 874,
+ "tokens_por_segundo": 80.5,
+ "casos": [
+  {
+   "id": "nombres-001",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 2323,
+   "tokens": 37,
+   "tokens_por_segundo": 35.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Lexmark International Trading\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "nombres-002",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 549,
+   "tokens": 39,
+   "tokens_por_segundo": 87.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Lignus S A\"]}],\"anios\":[2021]}"
+  },
+  {
+   "id": "nombres-003",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 525,
+   "tokens": 38,
+   "tokens_por_segundo": 89.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Listo Y Fresco\"]}],\"anios\":[2022]}"
+  },
+  {
+   "id": "nombres-004",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 622,
+   "tokens": 41,
+   "tokens_por_segundo": 82.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Papeles Impermeables Industriales\"]}],\"anios\":[2022]}"
+  },
+  {
+   "id": "nombres-005",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 573,
+   "tokens": 39,
+   "tokens_por_segundo": 81.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Carnes De Ternera\"]}],\"anios\":[2022]}"
+  },
+  {
+   "id": "nombres-006",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 578,
+   "tokens": 38,
+   "tokens_por_segundo": 80.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"patrimonio\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Cortbar S En\"]}],\"anios\":[2022]}"
+  },
+  {
+   "id": "nombres-007",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 548,
+   "tokens": 41,
+   "tokens_por_segundo": 90.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Comercializadora Internacional Gutierrez\"]}],\"anios\":[2021]}"
+  },
+  {
+   "id": "nombres-008",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 517,
+   "tokens": 40,
+   "tokens_por_segundo": 88.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Ferreagro El Trigal\"]}],\"anios\":[2023]}"
+  },
+  {
+   "id": "nombres-009",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 489,
+   "tokens": 39,
+   "tokens_por_segundo": 91.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Ricardo Y Ayerbe\"]}],\"anios\":[2021]}"
+  },
+  {
+   "id": "nombres-010",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 525,
+   "tokens": 40,
+   "tokens_por_segundo": 88.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Dermaologos Del Oriente\"]}],\"anios\":[2022]}"
+  },
+  {
+   "id": "nombres-011",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 535,
+   "tokens": 40,
+   "tokens_por_segundo": 89.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Bruspol & Cia\"]}],\"anios\":[2023]}"
+  },
+  {
+   "id": "nombres-012",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 515,
+   "tokens": 39,
+   "tokens_por_segundo": 88.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Nevada Air Supplies\"]}],\"anios\":[2022]}"
+  },
+  {
+   "id": "nombres-013",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 521,
+   "tokens": 38,
+   "tokens_por_segundo": 89.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Holland & Knight\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "nombres-014",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 485,
+   "tokens": 38,
+   "tokens_por_segundo": 90.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"patrimonio\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Juan Bedoya Ospina\"]}],\"anios\":[2022]}"
+  },
+  {
+   "id": "nombres-015",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 514,
+   "tokens": 37,
+   "tokens_por_segundo": 84.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Finmark Laboratories S\"]}],\"anios\":[2022]}"
+  },
+  {
+   "id": "nombres-016",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 507,
+   "tokens": 38,
+   "tokens_por_segundo": 88.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Conhogar S A\"]}],\"anios\":[2021]}"
+  },
+  {
+   "id": "nombres-017",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 521,
+   "tokens": 39,
+   "tokens_por_segundo": 87.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Inversiones Cortes Roman\"]}],\"anios\":[2022]}"
+  },
+  {
+   "id": "nombres-018",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 610,
+   "tokens": 41,
+   "tokens_por_segundo": 82.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Carmenza Matamoros Cardenas\"]}],\"anios\":[2023]}"
+  },
+  {
+   "id": "nombres-019",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 604,
+   "tokens": 39,
+   "tokens_por_segundo": 75.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Cruz Azul Colombia\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "nombres-020",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 634,
+   "tokens": 41,
+   "tokens_por_segundo": 76.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"patrimonio\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Agrochiguiros S A\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "nombres-021",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 637,
+   "tokens": 41,
+   "tokens_por_segundo": 75.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Promotora Doble E\"]}],\"anios\":[2022]}"
+  },
+  {
+   "id": "nombres-022",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 607,
+   "tokens": 38,
+   "tokens_por_segundo": 76.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Panaderia La Victoria\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "nombres-023",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 555,
+   "tokens": 39,
+   "tokens_por_segundo": 85.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Mujer Latina De\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "nombres-024",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 517,
+   "tokens": 38,
+   "tokens_por_segundo": 84.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"patrimonio\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Platea G 6\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "nombres-025",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 542,
+   "tokens": 39,
+   "tokens_por_segundo": 84.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Informatica Y Tributos\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "nombres-026",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 582,
+   "tokens": 39,
+   "tokens_por_segundo": 78.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Internacional De Celulares\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "nombres-027",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 667,
+   "tokens": 42,
+   "tokens_por_segundo": 75.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Construcenter Solo Tejas\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "nombres-028",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 614,
+   "tokens": 38,
+   "tokens_por_segundo": 72.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Flores El Cipres\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "nombres-029",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 578,
+   "tokens": 38,
+   "tokens_por_segundo": 78.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Maakal Colombia Sa\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "nombres-030",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 598,
+   "tokens": 39,
+   "tokens_por_segundo": 77.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Inversiones La Bastilla\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "nombres-031",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 818,
+   "tokens": 40,
+   "tokens_por_segundo": 56.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Inversiones Pcm S\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "nombres-032",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 718,
+   "tokens": 40,
+   "tokens_por_segundo": 67.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Seytu Cosmetica De\"]}],\"anios\":[2021]}"
+  },
+  {
+   "id": "nombres-033",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 528,
+   "tokens": 39,
+   "tokens_por_segundo": 88.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Grupo Optico Andes\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "nombres-034",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 555,
+   "tokens": 41,
+   "tokens_por_segundo": 86.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Jd Valvulas Tuberias\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "nombres-035",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 577,
+   "tokens": 38,
+   "tokens_por_segundo": 78.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"patrimonio\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Lopez De Estrada\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "nombres-036",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 612,
+   "tokens": 40,
+   "tokens_por_segundo": 79.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Mercados Familiares Ltda\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "nombres-037",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 819,
+   "tokens": 38,
+   "tokens_por_segundo": 53.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"patrimonio\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Productos Alimenticios Padel\"]}],\"anios\":[2021]}"
+  },
+  {
+   "id": "nombres-038",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 765,
+   "tokens": 39,
+   "tokens_por_segundo": 60.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Inteia S A\"]}],\"anios\":[2023]}"
+  },
+  {
+   "id": "nombres-039",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 511,
+   "tokens": 37,
+   "tokens_por_segundo": 82.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Igiga Colombia S\"]}],\"anios\":[2021]}"
+  },
+  {
+   "id": "nombres-040",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 575,
+   "tokens": 37,
+   "tokens_por_segundo": 76.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"patrimonio\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Gr 4 S\"]}],\"anios\":[2023]}"
+  },
+  {
+   "id": "nombres-041",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 739,
+   "tokens": 38,
+   "tokens_por_segundo": 57.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Edm Equipos Y\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "nombres-042",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 864,
+   "tokens": 40,
+   "tokens_por_segundo": 53.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Jv Holguin Ramos\"]}],\"anios\":[2023]}"
+  },
+  {
+   "id": "nombres-043",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 616,
+   "tokens": 39,
+   "tokens_por_segundo": 79.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Pumarejo Certain S\"]}],\"anios\":[2021]}"
+  },
+  {
+   "id": "nombres-044",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 510,
+   "tokens": 40,
+   "tokens_por_segundo": 89.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Inversiones Bugallo Hoyos\"]}],\"anios\":[2021]}"
+  },
+  {
+   "id": "nombres-045",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 536,
+   "tokens": 40,
+   "tokens_por_segundo": 85.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Inversiones Morales Serna\"]}],\"anios\":[2021]}"
+  },
+  {
+   "id": "nombres-046",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 702,
+   "tokens": 39,
+   "tokens_por_segundo": 62.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"patrimonio\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Mulas Y Remolques\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "nombres-047",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 580,
+   "tokens": 38,
+   "tokens_por_segundo": 79.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"J Liborio Mejia\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "nombres-048",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 646,
+   "tokens": 38,
+   "tokens_por_segundo": 69.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Ingersoll Rand Colombia\"]}],\"anios\":[2022]}"
+  },
+  {
+   "id": "nombres-049",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 847,
+   "tokens": 42,
+   "tokens_por_segundo": 58.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Construcorp Diseno Gerencia\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "nombres-050",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 774,
+   "tokens": 37,
+   "tokens_por_segundo": 55.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"patrimonio\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"El Cartel Del\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "nombres-051",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 851,
+   "tokens": 38,
+   "tokens_por_segundo": 54.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"patrimonio\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Casacentro S A\"]}],\"anios\":[2024]}"
+  },
+  {
+   "id": "nombres-052",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 611,
+   "tokens": 37,
+   "tokens_por_segundo": 76.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Weir Minerals Colombia\"]}],\"anios\":[2021]}"
+  },
+  {
+   "id": "nombres-053",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 620,
+   "tokens": 40,
+   "tokens_por_segundo": 78.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Donuts De Antioquia\"]}],\"anios\":[2022]}"
+  },
+  {
+   "id": "nombres-054",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 630,
+   "tokens": 38,
+   "tokens_por_segundo": 75.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Fq Tecnologia Sas\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "nombres-055",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 733,
+   "tokens": 43,
+   "tokens_por_segundo": 67.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Organizacion Inmobiliaria Fierro\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "nombres-056",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 874,
+   "tokens": 40,
+   "tokens_por_segundo": 55.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Serviagro Finca S\"]}],\"anios\":[2022]}"
+  },
+  {
+   "id": "nombres-057",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 905,
+   "tokens": 39,
+   "tokens_por_segundo": 51.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Bananeras De Uraba\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "nombres-058",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 697,
+   "tokens": 41,
+   "tokens_por_segundo": 73.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Dario Mejia Henao\"]}],\"anios\":[2022]}"
+  },
+  {
+   "id": "nombres-059",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 609,
+   "tokens": 38,
+   "tokens_por_segundo": 78.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Praxis Clinic Colombia\"]}],\"anios\":[2022]}"
+  },
+  {
+   "id": "nombres-060",
+   "categoria": "empresa nueva",
+   "correcta": true,
+   "ms": 701,
+   "tokens": 39,
+   "tokens_por_segundo": 63.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Vias Y Dragados\"]}],\"anios\":[2021]}"
+  },
+  {
+   "id": "nombres-061",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 803,
+   "tokens": 29,
+   "tokens_por_segundo": 51.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Mariquita\"]}]}"
+  },
+  {
+   "id": "nombres-062",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 1077,
+   "tokens": 55,
+   "tokens_por_segundo": 66.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Simijaca\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-063",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 823,
+   "tokens": 56,
+   "tokens_por_segundo": 77.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Cucunuba\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-064",
+   "categoria": "municipio nuevo",
+   "correcta": false,
+   "ms": 887,
+   "tokens": 30,
+   "tokens_por_segundo": 36.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Santander\"]}]}"
+  },
+  {
+   "id": "nombres-065",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 881,
+   "tokens": 59,
+   "tokens_por_segundo": 76.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"La Jagua de Ibirico\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-066",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 745,
+   "tokens": 54,
+   "tokens_por_segundo": 82.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Mocoa\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-067",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 697,
+   "tokens": 54,
+   "tokens_por_segundo": 87.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Carepa\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-068",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 406,
+   "tokens": 31,
+   "tokens_por_segundo": 89.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Tocaima\"]}]}"
+  },
+  {
+   "id": "nombres-069",
+   "categoria": "municipio nuevo",
+   "correcta": false,
+   "ms": 534,
+   "tokens": 30,
+   "tokens_por_segundo": 70.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Cauca\"]}]}"
+  },
+  {
+   "id": "nombres-070",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 691,
+   "tokens": 55,
+   "tokens_por_segundo": 90.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Ventaquemada\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-071",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 433,
+   "tokens": 32,
+   "tokens_por_segundo": 88.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Bugalagrande\"]}]}"
+  },
+  {
+   "id": "nombres-072",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 406,
+   "tokens": 30,
+   "tokens_por_segundo": 88.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"San Jacinto\"]}]}"
+  },
+  {
+   "id": "nombres-073",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 685,
+   "tokens": 55,
+   "tokens_por_segundo": 89.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Lerida\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-074",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 403,
+   "tokens": 31,
+   "tokens_por_segundo": 88.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Puerto Concordia\"]}]}"
+  },
+  {
+   "id": "nombres-075",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 439,
+   "tokens": 31,
+   "tokens_por_segundo": 81.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Puerto Nare\"]}]}"
+  },
+  {
+   "id": "nombres-076",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 731,
+   "tokens": 56,
+   "tokens_por_segundo": 85.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Lebrija\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-077",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 683,
+   "tokens": 55,
+   "tokens_por_segundo": 88.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Berbeo\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-078",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 394,
+   "tokens": 29,
+   "tokens_por_segundo": 86.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Salgar\"]}]}"
+  },
+  {
+   "id": "nombres-079",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 402,
+   "tokens": 30,
+   "tokens_por_segundo": 85.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Cerrito\"]}]}"
+  },
+  {
+   "id": "nombres-080",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 534,
+   "tokens": 29,
+   "tokens_por_segundo": 75.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Pesca\"]}]}"
+  },
+  {
+   "id": "nombres-081",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 482,
+   "tokens": 29,
+   "tokens_por_segundo": 78.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Tabio\"]}]}"
+  },
+  {
+   "id": "nombres-082",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 698,
+   "tokens": 54,
+   "tokens_por_segundo": 84.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Fredonia\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-083",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 497,
+   "tokens": 31,
+   "tokens_por_segundo": 72.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Sasaima\"]}]}"
+  },
+  {
+   "id": "nombres-084",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 796,
+   "tokens": 56,
+   "tokens_por_segundo": 76.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Tauramena\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-085",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 495,
+   "tokens": 29,
+   "tokens_por_segundo": 78.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Salento\"]}]}"
+  },
+  {
+   "id": "nombres-086",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 469,
+   "tokens": 30,
+   "tokens_por_segundo": 78.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Zarzal\"]}]}"
+  },
+  {
+   "id": "nombres-087",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 478,
+   "tokens": 31,
+   "tokens_por_segundo": 81.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Puerto Carreno\"]}]}"
+  },
+  {
+   "id": "nombres-088",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 756,
+   "tokens": 55,
+   "tokens_por_segundo": 80.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Guamal\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-089",
+   "categoria": "municipio nuevo",
+   "correcta": false,
+   "ms": 414,
+   "tokens": 27,
+   "tokens_por_segundo": 81.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Honda\"]}]}"
+  },
+  {
+   "id": "nombres-090",
+   "categoria": "municipio nuevo",
+   "correcta": false,
+   "ms": 631,
+   "tokens": 32,
+   "tokens_por_segundo": 60.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"San Andrés y Providencia\"]}]}"
+  },
+  {
+   "id": "nombres-091",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 470,
+   "tokens": 29,
+   "tokens_por_segundo": 78.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Apia\"]}]}"
+  },
+  {
+   "id": "nombres-092",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 725,
+   "tokens": 55,
+   "tokens_por_segundo": 82.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Ginebra\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-093",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 738,
+   "tokens": 54,
+   "tokens_por_segundo": 82.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Ortega\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-094",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 724,
+   "tokens": 55,
+   "tokens_por_segundo": 82.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Pelaya\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-095",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 721,
+   "tokens": 55,
+   "tokens_por_segundo": 84.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"San Cayetano\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-096",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 494,
+   "tokens": 30,
+   "tokens_por_segundo": 74.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Mistrato\"]}]}"
+  },
+  {
+   "id": "nombres-097",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 411,
+   "tokens": 29,
+   "tokens_por_segundo": 82.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Flandes\"]}]}"
+  },
+  {
+   "id": "nombres-098",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 423,
+   "tokens": 30,
+   "tokens_por_segundo": 82.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Guacari\"]}]}"
+  },
+  {
+   "id": "nombres-099",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 477,
+   "tokens": 30,
+   "tokens_por_segundo": 78.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Sabanalarga\"]}]}"
+  },
+  {
+   "id": "nombres-100",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 496,
+   "tokens": 31,
+   "tokens_por_segundo": 79.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Barrancas\"]}]}"
+  },
+  {
+   "id": "nombres-101",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 443,
+   "tokens": 29,
+   "tokens_por_segundo": 82.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Miranda\"]}]}"
+  },
+  {
+   "id": "nombres-102",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 718,
+   "tokens": 55,
+   "tokens_por_segundo": 84.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Magangue\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-103",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 455,
+   "tokens": 29,
+   "tokens_por_segundo": 78.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Melgar\"]}]}"
+  },
+  {
+   "id": "nombres-104",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 441,
+   "tokens": 32,
+   "tokens_por_segundo": 86.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Puerto Caicedo\"]}]}"
+  },
+  {
+   "id": "nombres-105",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 410,
+   "tokens": 30,
+   "tokens_por_segundo": 85.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Raquira\"]}]}"
+  },
+  {
+   "id": "nombres-106",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 768,
+   "tokens": 54,
+   "tokens_por_segundo": 80.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"San Martin\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-107",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 767,
+   "tokens": 54,
+   "tokens_por_segundo": 80.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Rivera\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-108",
+   "categoria": "municipio nuevo",
+   "correcta": false,
+   "ms": 902,
+   "tokens": 56,
+   "tokens_por_segundo": 66.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Putumayo\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-109",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 477,
+   "tokens": 32,
+   "tokens_por_segundo": 78.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Paratebueno\"]}]}"
+  },
+  {
+   "id": "nombres-110",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 441,
+   "tokens": 29,
+   "tokens_por_segundo": 87.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Neira\"]}]}"
+  },
+  {
+   "id": "nombres-111",
+   "categoria": "municipio nuevo",
+   "correcta": false,
+   "ms": null,
+   "tokens": 0,
+   "error": "NombreNoEncontrado: No encontré empresas en una ciudad llamada «San Carlos de Guaraco»."
+  },
+  {
+   "id": "nombres-112",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 683,
+   "tokens": 55,
+   "tokens_por_segundo": 88.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Remedios\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-113",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 707,
+   "tokens": 55,
+   "tokens_por_segundo": 87.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Venadillo\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-114",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 401,
+   "tokens": 29,
+   "tokens_por_segundo": 89.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Santa Rosa\"]}]}"
+  },
+  {
+   "id": "nombres-115",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 429,
+   "tokens": 29,
+   "tokens_por_segundo": 85.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"San Pablo\"]}]}"
+  },
+  {
+   "id": "nombres-116",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 684,
+   "tokens": 54,
+   "tokens_por_segundo": 87.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"San Alberto\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-117",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 429,
+   "tokens": 30,
+   "tokens_por_segundo": 87.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Montelibano\"]}]}"
+  },
+  {
+   "id": "nombres-118",
+   "categoria": "municipio nuevo",
+   "correcta": false,
+   "ms": 868,
+   "tokens": 55,
+   "tokens_por_segundo": 69.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Guaviare\"]}],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "nombres-119",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 487,
+   "tokens": 31,
+   "tokens_por_segundo": 77.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Anolaima\"]}]}"
+  },
+  {
+   "id": "nombres-120",
+   "categoria": "municipio nuevo",
+   "correcta": true,
+   "ms": 468,
+   "tokens": 29,
+   "tokens_por_segundo": 81.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"ciudad\",\"valores\":[\"Sonson\"]}]}"
+  }
+ ]
+}

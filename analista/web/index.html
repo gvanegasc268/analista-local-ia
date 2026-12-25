@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Analista local</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="marca">
+      <img src="favicon.svg" alt="" width="28" height="28">
+      <span>Analista local</span>
+    </div>
+    <p class="estado" id="estado" role="status">Conectando…</p>
+  </header>
+
+  <div class="cuerpo">
+    <main>
+      <form id="formulario" class="pregunta">
+        <label for="entrada">Pregunta por los estados financieros</label>
+        <div class="campo">
+          <input id="entrada" name="pregunta" autocomplete="off" maxlength="400" required minlength="3"
+                 placeholder="¿Qué sectores crecieron más en ingresos en 2025?">
+          <button type="submit" id="enviar">Consultar</button>
+        </div>
+        <p class="continuar" id="continuar" hidden>
+          <span>Puedes seguir sobre esta respuesta: «¿y en 2023?», «ahora por sector», «solo Antioquia».</span>
+          <button type="button" class="secundario" id="nueva">Nueva consulta</button>
+        </p>
+      </form>
+
+      <section id="inicio" class="inicio" aria-label="Preguntas para empezar">
+        <h2>Para empezar</h2>
+        <ul id="ejemplos"></ul>
+      </section>
+
+      <section id="resultado" class="resultado" aria-live="polite" hidden></section>
+    </main>
+
+    <aside>
+      <section>
+        <h2>Consultas de esta sesión</h2>
+        <ol id="historial" class="historial"><li class="vacio">Aquí quedan tus preguntas.</li></ol>
+      </section>
+      <section>
+        <h2>Métricas disponibles</h2>
+        <dl id="metricas" class="metricas"></dl>
+      </section>
+    </aside>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,926 @@
+{
+ "modelo": "Qwen3.5-0.8B-Q4_K_M",
+ "modo": "plan",
+ "conjunto": "prueba",
+ "preguntas": 100,
+ "correctas": 7,
+ "acierto": 0.07,
+ "por_categoria": {
+  "total": "0/8",
+  "filtro": "0/10",
+  "ranking": "1/10",
+  "evolucion": "0/8",
+  "variacion": "0/8",
+  "umbral": "0/8",
+  "razon": "1/8",
+  "empresa": "0/6",
+  "combinada": "0/6",
+  "fuera": "3/8",
+  "seguimiento": "2/20"
+ },
+ "ms_mediana": 1525,
+ "ms_p95": 2898,
+ "tokens_por_segundo": 79.5,
+ "casos": [
+  {
+   "id": "prueba-01",
+   "categoria": "total",
+   "correcta": false,
+   "ms": 1943,
+   "tokens": 136,
+   "tokens_por_segundo": 81.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"anios\":[2024],\"orden\":{\"metrica\":\"utilidad_neta\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-02",
+   "categoria": "total",
+   "correcta": false,
+   "ms": 2020,
+   "tokens": 154,
+   "tokens_por_segundo": 80.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"patrimonio\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2025],\"umbrales\":[{\"metrica\":\"patrimonio\",\"operador\":\">\",\"valor\":200.0,\"unidad\":\"miles_de_millones\"}],\"orden\":{\"metrica\":\"patrimonio\"}}"
+  },
+  {
+   "id": "prueba-03",
+   "categoria": "total",
+   "correcta": false,
+   "ms": 1149,
+   "tokens": 74,
+   "tokens_por_segundo": 74.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"pasivos\"],\"agrupar_por\":[\"departamento\"],\"anios\":[2023],\"variacion\":true,\"orden\":{\"metrica\":\"pasivos\"}}"
+  },
+  {
+   "id": "prueba-04",
+   "categoria": "total",
+   "correcta": false,
+   "ms": 1654,
+   "tokens": 110,
+   "tokens_por_segundo": 72.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"gastos_administracion\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2022],\"variacion\":true,\"orden\":{\"metrica\":\"gastos_administracion\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-05",
+   "categoria": "total",
+   "correcta": false,
+   "ms": 1493,
+   "tokens": 94,
+   "tokens_por_segundo": 68.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2021],\"orden\":{\"metrica\":\"numero_empresas\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-06",
+   "categoria": "total",
+   "correcta": false,
+   "ms": 1775,
+   "tokens": 120,
+   "tokens_por_segundo": 72.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"efectivo\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"anios\":[2024],\"variacion\":true,\"orden\":{\"metrica\":\"efectivo\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-07",
+   "categoria": "total",
+   "correcta": false,
+   "ms": 1579,
+   "tokens": 109,
+   "tokens_por_segundo": 74.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"costo_ventas\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2025],\"orden\":{\"metrica\":\"costo_ventas\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-08",
+   "categoria": "total",
+   "correcta": false,
+   "ms": 1574,
+   "tokens": 103,
+   "tokens_por_segundo": 68.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"costos_financieros\",\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2023],\"variacion\":true,\"orden\":{\"metrica\":\"costos_financieros\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-09",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": 1529,
+   "tokens": 109,
+   "tokens_por_segundo": 77.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Boyacá\"]}],\"anios\":[2023],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-10",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": 993,
+   "tokens": 74,
+   "tokens_por_segundo": 80.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"agrupar_por\":[\"departamento\"],\"anios\":[2024],\"variacion\":true,\"orden\":{\"metrica\":\"activos\"}}"
+  },
+  {
+   "id": "prueba-11",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": 1621,
+   "tokens": 119,
+   "tokens_por_segundo": 79.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Inmobiliario\"]}],\"anios\":[2021,2022,2023,2024,2025],\"orden\":{\"metrica\":\"numero_empresas\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-12",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": 1388,
+   "tokens": 95,
+   "tokens_por_segundo": 73.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"pasivos\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Meta\"]}],\"anios\":[2022],\"variacion\":true,\"orden\":{\"metrica\":\"pasivos\"}}"
+  },
+  {
+   "id": "prueba-13",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": 2028,
+   "tokens": 119,
+   "tokens_por_segundo": 61.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\",\"activos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2023],\"variacion\":true,\"orden\":{\"metrica\":\"ingresos\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-14",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": 1415,
+   "tokens": 109,
+   "tokens_por_segundo": 84.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"grupo_niif\",\"valores\":[\"Plenas\"]}],\"anios\":[2024],\"variacion\":true,\"orden\":{\"metrica\":\"utilidad_neta\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-15",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": 1529,
+   "tokens": 117,
+   "tokens_por_segundo": 81.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"actividad\",\"valores\":[\"aves de corral\"]}],\"anios\":[2025],\"variacion\":true,\"orden\":{\"metrica\":\"ingresos\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-16",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": 995,
+   "tokens": 76,
+   "tokens_por_segundo": 83.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"cartera\"],\"agrupar_por\":[\"departamento\"],\"anios\":[2024],\"variacion\":true,\"orden\":{\"metrica\":\"cartera\"}}"
+  },
+  {
+   "id": "prueba-17",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": 1998,
+   "tokens": 146,
+   "tokens_por_segundo": 77.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"anios\":[2021,2022,2023,2024,2025],\"variacion\":true,\"orden\":{\"metrica\":\"numero_empresas\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-18",
+   "categoria": "filtro",
+   "correcta": false,
+   "ms": 1712,
+   "tokens": 126,
+   "tokens_por_segundo": 77.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"gastos_ventas\",\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\"]}],\"anios\":[2021],\"orden\":{\"metrica\":\"gastos_ventas\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-19",
+   "categoria": "ranking",
+   "correcta": true,
+   "ms": 1149,
+   "tokens": 89,
+   "tokens_por_segundo": 85.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Financiero y seguros\"]}],\"orden\":{\"metrica\":\"utilidad_neta\"},\"limite\":5}"
+  },
+  {
+   "id": "prueba-20",
+   "categoria": "ranking",
+   "correcta": false,
+   "ms": 1553,
+   "tokens": 115,
+   "tokens_por_segundo": 80.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"orden\":{\"metrica\":\"numero_empresas\"},\"limite\":10}"
+  },
+  {
+   "id": "prueba-21",
+   "categoria": "ranking",
+   "correcta": false,
+   "ms": 1219,
+   "tokens": 96,
+   "tokens_por_segundo": 85.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Tolima\"]}],\"anios\":[2023],\"orden\":{\"metrica\":\"activos\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-22",
+   "categoria": "ranking",
+   "correcta": false,
+   "ms": 1469,
+   "tokens": 100,
+   "tokens_por_segundo": 74.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\",\"cartera\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2023],\"variacion\":true,\"orden\":{\"metrica\":\"numero_empresas\"},\"limite\":15}"
+  },
+  {
+   "id": "prueba-23",
+   "categoria": "ranking",
+   "correcta": false,
+   "ms": 1742,
+   "tokens": 122,
+   "tokens_por_segundo": 75.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"anios\":[2023],\"variacion\":true,\"orden\":{\"metrica\":\"ingresos\"},\"limite\":8}"
+  },
+  {
+   "id": "prueba-24",
+   "categoria": "ranking",
+   "correcta": false,
+   "ms": 1278,
+   "tokens": 96,
+   "tokens_por_segundo": 80.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"patrimonio\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2023],\"variacion\":true,\"orden\":{\"metrica\":\"patrimonio\"}}"
+  },
+  {
+   "id": "prueba-25",
+   "categoria": "ranking",
+   "correcta": false,
+   "ms": 1441,
+   "tokens": 108,
+   "tokens_por_segundo": 80.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2024],\"variacion\":true,\"orden\":{\"metrica\":\"utilidad_neta\"},\"limite\":10}"
+  },
+  {
+   "id": "prueba-26",
+   "categoria": "ranking",
+   "correcta": false,
+   "ms": 1297,
+   "tokens": 96,
+   "tokens_por_segundo": 79.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"inventarios\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2022],\"variacion\":true,\"orden\":{\"metrica\":\"inventarios\"}}"
+  },
+  {
+   "id": "prueba-27",
+   "categoria": "ranking",
+   "correcta": false,
+   "ms": 1283,
+   "tokens": 100,
+   "tokens_por_segundo": 83.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_bruta\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2021],\"variacion\":true,\"orden\":{\"metrica\":\"utilidad_bruta\"}}"
+  },
+  {
+   "id": "prueba-28",
+   "categoria": "ranking",
+   "correcta": false,
+   "ms": 1251,
+   "tokens": 97,
+   "tokens_por_segundo": 82.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"actividad\",\"valores\":[\"agropecuario\"]}],\"anios\":[2023],\"variacion\":true,\"orden\":{\"metrica\":\"activos\"}}"
+  },
+  {
+   "id": "prueba-29",
+   "categoria": "evolucion",
+   "correcta": false,
+   "ms": 1293,
+   "tokens": 98,
+   "tokens_por_segundo": 84.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"agrupar_por\":[\"departamento\"],\"anios\":[2021,2022,2023,2024,2025],\"variacion\":true,\"orden\":{\"metrica\":\"activos\"}}"
+  },
+  {
+   "id": "prueba-30",
+   "categoria": "evolucion",
+   "correcta": false,
+   "ms": 1944,
+   "tokens": 130,
+   "tokens_por_segundo": 78.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Magdalena\"]}],\"anios\":[2021,2022,2023,2024,2025],\"orden\":{\"metrica\":\"numero_empresas\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-31",
+   "categoria": "evolucion",
+   "correcta": false,
+   "ms": 2020,
+   "tokens": 146,
+   "tokens_por_segundo": 75.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"anios\":[2021,2022,2023,2024,2025],\"variacion\":true,\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "prueba-32",
+   "categoria": "evolucion",
+   "correcta": false,
+   "ms": 2125,
+   "tokens": 157,
+   "tokens_por_segundo": 83.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"endeudamiento\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Cundinamarca\",\"Guainía\",\"Guaviare\",\"Huila\",\"La Guajira\",\"Putumayo\"]}],\"anios\":[2021,2022,2023,2024,2025],\"orden\":{\"metrica\":\"endeudamiento\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-33",
+   "categoria": "evolucion",
+   "correcta": false,
+   "ms": 1525,
+   "tokens": 110,
+   "tokens_por_segundo": 85.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_operacional\"],\"agrupar_por\":[\"anio\"],\"filtros\":[{\"campo\":\"actividad\",\"valores\":[\"industria\"]}],\"anios\":[2023,2024,2025],\"orden\":{\"metrica\":\"utilidad_operacional\"}}"
+  },
+  {
+   "id": "prueba-34",
+   "categoria": "evolucion",
+   "correcta": false,
+   "ms": 1597,
+   "tokens": 108,
+   "tokens_por_segundo": 79.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2021],\"orden\":{\"metrica\":\"utilidad_neta\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-35",
+   "categoria": "evolucion",
+   "correcta": false,
+   "ms": 1595,
+   "tokens": 121,
+   "tokens_por_segundo": 82.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"pasivos\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Santander\"]}],\"anios\":[2021,2022,2023,2024,2025],\"variacion\":true,\"orden\":{\"metrica\":\"pasivos\"}}"
+  },
+  {
+   "id": "prueba-36",
+   "categoria": "evolucion",
+   "correcta": false,
+   "ms": 1956,
+   "tokens": 138,
+   "tokens_por_segundo": 82.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\",\"margen_operacional\"],\"agrupar_por\":[\"anio\"],\"filtros\":[{\"campo\":\"actividad\",\"valores\":[\"energía\"]}],\"anios\":[2021,2022,2023,2024,2025],\"orden\":{\"metrica\":\"utilidad_neta\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-37",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": 1464,
+   "tokens": 104,
+   "tokens_por_segundo": 84.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"anio\"],\"filtros\":[{\"campo\":\"actividad\",\"valores\":[\"industria\"]}],\"anios\":[2025,2024],\"orden\":{\"metrica\":\"utilidad_neta\"}}"
+  },
+  {
+   "id": "prueba-38",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": 1061,
+   "tokens": 82,
+   "tokens_por_segundo": 83.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"agrupar_por\":[\"departamento\"],\"anios\":[2023],\"variacion\":true,\"orden\":{\"metrica\":\"activos\"}}"
+  },
+  {
+   "id": "prueba-39",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": 1232,
+   "tokens": 82,
+   "tokens_por_segundo": 72.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"agrupar_por\":[\"departamento\"],\"anios\":[2022],\"variacion\":true,\"orden\":{\"metrica\":\"activos\"}}"
+  },
+  {
+   "id": "prueba-40",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": 1647,
+   "tokens": 106,
+   "tokens_por_segundo": 69.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Huila\"]}],\"anios\":[2024],\"variacion\":true,\"orden\":{\"metrica\":\"ingresos\"},\"limite\":5}"
+  },
+  {
+   "id": "prueba-41",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": 1394,
+   "tokens": 88,
+   "tokens_por_segundo": 71.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"patrimonio\"],\"agrupar_por\":[\"departamento\"],\"anios\":[2022,2024],\"variacion\":true,\"orden\":{\"metrica\":\"patrimonio\"}}"
+  },
+  {
+   "id": "prueba-42",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": 1594,
+   "tokens": 113,
+   "tokens_por_segundo": 76.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"actividad\",\"valores\":[\"turismo\",\"hoteles\",\"comida\"]}],\"anios\":[2025],\"variacion\":true,\"orden\":{\"metrica\":\"numero_empresas\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-43",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": 1763,
+   "tokens": 142,
+   "tokens_por_segundo": 85.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]},{\"campo\":\"actividad\",\"valores\":[\"Transporte y almacenamiento\"]}],\"anios\":[2024],\"variacion\":true,\"orden\":{\"metrica\":\"ingresos\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-44",
+   "categoria": "variacion",
+   "correcta": false,
+   "ms": 1589,
+   "tokens": 111,
+   "tokens_por_segundo": 82.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"margen_neto\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"actividad\",\"valores\":[\"comercio\"]}],\"anios\":[2024],\"orden\":{\"metrica\":\"margen_neto\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-45",
+   "categoria": "umbral",
+   "correcta": false,
+   "ms": 1700,
+   "tokens": 123,
+   "tokens_por_segundo": 75.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\",\"activos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\"]}],\"anios\":[2021],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-46",
+   "categoria": "umbral",
+   "correcta": false,
+   "ms": 1444,
+   "tokens": 116,
+   "tokens_por_segundo": 84.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Transporte y almacenamiento\"]}],\"anios\":[2025],\"variacion\":true,\"orden\":{\"metrica\":\"numero_empresas\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-47",
+   "categoria": "umbral",
+   "correcta": false,
+   "ms": 1582,
+   "tokens": 122,
+   "tokens_por_segundo": 82.0,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"anios\":[2024],\"variacion\":true,\"orden\":{\"metrica\":\"ingresos\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-48",
+   "categoria": "umbral",
+   "correcta": false,
+   "ms": 2898,
+   "tokens": 232,
+   "tokens_por_segundo": 82.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Atlántico\"]},{\"campo\":\"sector\",\"valores\":[\"Industria manufacturera\"]},{\"campo\":\"actividad\",\"valores\":[\"industriales\"]}],\"anios\":[2022],\"umbrales\":[{\"metrica\":\"utilidad_neta\",\"operador\":\">\",\"valor\":100.0,\"unidad\":\"millones\"}],\"orden\":{\"metrica\":\"utilidad_neta\"},\"limite\":5}"
+  },
+  {
+   "id": "prueba-49",
+   "categoria": "umbral",
+   "correcta": false,
+   "ms": 1316,
+   "tokens": 98,
+   "tokens_por_segundo": 78.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"margen_neto\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2023],\"variacion\":true,\"orden\":{\"metrica\":\"margen_neto\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-50",
+   "categoria": "umbral",
+   "correcta": false,
+   "ms": 2053,
+   "tokens": 151,
+   "tokens_por_segundo": 77.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"patrimonio\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2023],\"umbrales\":[{\"metrica\":\"patrimonio\",\"operador\":\"<\",\"valor\":-1.0,\"unidad\":\"miles_de_millones\"}],\"orden\":{\"metrica\":\"patrimonio\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-51",
+   "categoria": "umbral",
+   "correcta": false,
+   "ms": 2175,
+   "tokens": 118,
+   "tokens_por_segundo": 56.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"anios\":[2025],\"orden\":{\"metrica\":\"numero_empresas\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-52",
+   "categoria": "umbral",
+   "correcta": false,
+   "ms": 1325,
+   "tokens": 92,
+   "tokens_por_segundo": 76.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"pasivos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2023],\"variacion\":true,\"orden\":{\"metrica\":\"pasivos\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-53",
+   "categoria": "razon",
+   "correcta": true,
+   "ms": 1247,
+   "tokens": 97,
+   "tokens_por_segundo": 83.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"roe\"],\"agrupar_por\":[\"sector\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Financiero y seguros\"]}],\"anios\":[2024],\"orden\":{\"metrica\":\"roe\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-54",
+   "categoria": "razon",
+   "correcta": false,
+   "ms": 1477,
+   "tokens": 112,
+   "tokens_por_segundo": 81.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"margen_bruto\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Norte de Santander\"]}],\"anios\":[2021],\"orden\":{\"metrica\":\"margen_bruto\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-55",
+   "categoria": "razon",
+   "correcta": false,
+   "ms": 1317,
+   "tokens": 96,
+   "tokens_por_segundo": 78.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"roa\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2023],\"variacion\":true,\"orden\":{\"metrica\":\"roa\"}}"
+  },
+  {
+   "id": "prueba-56",
+   "categoria": "razon",
+   "correcta": false,
+   "ms": 1517,
+   "tokens": 92,
+   "tokens_por_segundo": 64.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"razon_corriente\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Cundinamarca\"]}],\"anios\":[2021],\"variacion\":true,\"orden\":{\"metrica\":\"razon_corriente\"}}"
+  },
+  {
+   "id": "prueba-57",
+   "categoria": "razon",
+   "correcta": false,
+   "ms": 1294,
+   "tokens": 94,
+   "tokens_por_segundo": 77.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"endeudamiento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Cesar\"]}],\"anios\":[2021],\"orden\":{\"metrica\":\"endeudamiento\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-58",
+   "categoria": "razon",
+   "correcta": false,
+   "ms": 1670,
+   "tokens": 130,
+   "tokens_por_segundo": 82.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"margen_operacional\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"anios\":[2022],\"variacion\":true,\"orden\":{\"metrica\":\"margen_operacional\"}}"
+  },
+  {
+   "id": "prueba-59",
+   "categoria": "razon",
+   "correcta": false,
+   "ms": 1641,
+   "tokens": 113,
+   "tokens_por_segundo": 72.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"endeudamiento\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"orden\":{\"metrica\":\"endeudamiento\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-60",
+   "categoria": "razon",
+   "correcta": false,
+   "ms": 2038,
+   "tokens": 136,
+   "tokens_por_segundo": 78.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"anios\":[2025],\"orden\":{\"metrica\":\"utilidad_neta\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-61",
+   "categoria": "empresa",
+   "correcta": false,
+   "ms": 1025,
+   "tokens": 74,
+   "tokens_por_segundo": 77.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"agrupar_por\":[\"departamento\"],\"anios\":[2022],\"variacion\":true,\"orden\":{\"metrica\":\"activos\"}}"
+  },
+  {
+   "id": "prueba-62",
+   "categoria": "empresa",
+   "correcta": false,
+   "ms": 1639,
+   "tokens": 102,
+   "tokens_por_segundo": 65.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"margen_neto\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2023],\"variacion\":true,\"orden\":{\"metrica\":\"margen_neto\"}}"
+  },
+  {
+   "id": "prueba-63",
+   "categoria": "empresa",
+   "correcta": false,
+   "ms": 4117,
+   "tokens": 263,
+   "tokens_por_segundo": 65.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\",\"pasivos\",\"endeudamiento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]},{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]},{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]},{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"anios\":[2021],\"orden\":{\"metrica\":\"endeudamiento\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-64",
+   "categoria": "empresa",
+   "correcta": false,
+   "ms": 1828,
+   "tokens": 119,
+   "tokens_por_segundo": 78.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\",\"costo_ventas\",\"utilidad_neta\"],\"agrupar_por\":[\"anio\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Arauca\"]}],\"anios\":[2024],\"orden\":{\"metrica\":\"utilidad_neta\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-65",
+   "categoria": "empresa",
+   "correcta": false,
+   "ms": 1994,
+   "tokens": 131,
+   "tokens_por_segundo": 68.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Cundinamarca\",\"Valle del Cauca\",\"Valle del Cauca\"]}],\"anios\":[2024],\"variacion\":true,\"orden\":{\"metrica\":\"ingresos\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-66",
+   "categoria": "empresa",
+   "correcta": false,
+   "ms": 1797,
+   "tokens": 115,
+   "tokens_por_segundo": 67.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2025],\"variacion\":true,\"orden\":{\"metrica\":\"ingresos\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-67",
+   "categoria": "combinada",
+   "correcta": false,
+   "ms": 1749,
+   "tokens": 140,
+   "tokens_por_segundo": 84.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\",\"margen_neto\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Antioquia\"]}],\"anios\":[2021,2022,2023,2024,2025],\"variacion\":true,\"orden\":{\"metrica\":\"margen_neto\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-68",
+   "categoria": "combinada",
+   "correcta": false,
+   "ms": 1316,
+   "tokens": 106,
+   "tokens_por_segundo": 85.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\",\"pasivos\",\"patrimonio\"],\"agrupar_por\":[\"departamento\"],\"anios\":[2021,2022,2023,2024,2025],\"variacion\":true,\"orden\":{\"metrica\":\"activos\"}}"
+  },
+  {
+   "id": "prueba-69",
+   "categoria": "combinada",
+   "correcta": false,
+   "ms": 1224,
+   "tokens": 96,
+   "tokens_por_segundo": 84.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"departamento\"],\"anios\":[2021,2022,2023,2024],\"variacion\":true,\"orden\":{\"metrica\":\"utilidad_neta\"}}"
+  },
+  {
+   "id": "prueba-70",
+   "categoria": "combinada",
+   "correcta": false,
+   "ms": 3839,
+   "tokens": 265,
+   "tokens_por_segundo": 70.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"agrupar_por\":[\"departamento\",\"sector\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]},{\"campo\":\"departamento\",\"valores\":[\"Bolívar\",\"Boyacá\",\"Caldas\",\"Cauca\",\"Cesar\",\"Chocó\"]},{\"campo\":\"departamento\",\"valores\":[\"Cundinamarca\",\"Guainía\",\"Guaviare\",\"Huila\",\"La Guajira\",\"Meta\"]},{\"campo\":\"departamento\",\"valores\":[\"Norte de Santander\",\"Putumayo\",\"Quindío\",\"Risaralda\",\"San Andrés y Providencia\",\"Santander\"]}],\"anios\":[2025],\"orden\":{\"metrica\":\"numero_empresas\"},\"limite\":100}"
+  },
+  {
+   "id": "prueba-71",
+   "categoria": "combinada",
+   "correcta": false,
+   "ms": 1942,
+   "tokens": 141,
+   "tokens_por_segundo": 75.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Antioquia\"]}],\"anios\":[2021,2022,2023,2024,2025],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":10}"
+  },
+  {
+   "id": "prueba-72",
+   "categoria": "combinada",
+   "correcta": false,
+   "ms": 2111,
+   "tokens": 161,
+   "tokens_por_segundo": 79.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"roe\",\"endeudamiento\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"anios\":[2021,2022,2023,2024,2025],\"variacion\":true,\"orden\":{\"metrica\":\"roe\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-73",
+   "categoria": "fuera",
+   "correcta": true,
+   "ms": 425,
+   "tokens": 18,
+   "tokens_por_segundo": 55.1,
+   "producido": "{\"alcance\":\"fuera_de_alcance\"}"
+  },
+  {
+   "id": "prueba-74",
+   "categoria": "fuera",
+   "correcta": true,
+   "ms": 442,
+   "tokens": 18,
+   "tokens_por_segundo": 57.5,
+   "producido": "{\"alcance\":\"fuera_de_alcance\"}"
+  },
+  {
+   "id": "prueba-75",
+   "categoria": "fuera",
+   "correcta": false,
+   "ms": 1695,
+   "tokens": 126,
+   "tokens_por_segundo": 80.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\",\"costo_ventas\",\"utilidad_bruta\",\"gastos_administracion\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2023],\"variacion\":true,\"orden\":{\"metrica\":\"utilidad_bruta\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-76",
+   "categoria": "fuera",
+   "correcta": false,
+   "ms": 3904,
+   "tokens": 302,
+   "tokens_por_segundo": 78.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]},{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]},{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]},{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"anios\":[2021],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-77",
+   "categoria": "fuera",
+   "correcta": true,
+   "ms": 429,
+   "tokens": 18,
+   "tokens_por_segundo": 60.7,
+   "producido": "{\"alcance\":\"fuera_de_alcance\"}"
+  },
+  {
+   "id": "prueba-78",
+   "categoria": "fuera",
+   "correcta": false,
+   "ms": 2346,
+   "tokens": 133,
+   "tokens_por_segundo": 60.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Cesar\",\"Chocó\",\"Cundinamarca\",\"Guainía\",\"Guaviare\",\"Huila\"]}],\"anios\":[2023],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-79",
+   "categoria": "fuera",
+   "correcta": false,
+   "ms": 1936,
+   "tokens": 116,
+   "tokens_por_segundo": 70.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"anio\"],\"filtros\":[{\"campo\":\"actividad\",\"valores\":[\"industria\"]}],\"anios\":[2023,2024,2025],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-80",
+   "categoria": "fuera",
+   "correcta": false,
+   "ms": 4140,
+   "tokens": 294,
+   "tokens_por_segundo": 72.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]},{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]},{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]},{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"anios\":[2021],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-81",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 707,
+   "tokens": 47,
+   "tokens_por_segundo": 84.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2021]}"
+  },
+  {
+   "id": "prueba-82",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1125,
+   "tokens": 84,
+   "tokens_por_segundo": 85.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Atlántico\"]}],\"anios\":[2024],\"variacion\":true,\"orden\":{\"metrica\":\"utilidad_neta\"}}"
+  },
+  {
+   "id": "prueba-83",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1200,
+   "tokens": 85,
+   "tokens_por_segundo": 81.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Valle del Cauca\"]}],\"anios\":[2023],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":10}"
+  },
+  {
+   "id": "prueba-84",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1598,
+   "tokens": 108,
+   "tokens_por_segundo": 74.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2023],\"variacion\":true,\"orden\":{\"metrica\":\"utilidad_neta\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-85",
+   "categoria": "seguimiento",
+   "correcta": true,
+   "ms": 686,
+   "tokens": 48,
+   "tokens_por_segundo": 87.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Postobón\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "prueba-86",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1856,
+   "tokens": 110,
+   "tokens_por_segundo": 66.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"anios\":[2023],\"variacion\":true,\"orden\":{\"metrica\":\"utilidad_neta\"}}"
+  },
+  {
+   "id": "prueba-87",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1493,
+   "tokens": 108,
+   "tokens_por_segundo": 84.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2023],\"variacion\":true,\"orden\":{\"metrica\":\"utilidad_neta\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-88",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1481,
+   "tokens": 111,
+   "tokens_por_segundo": 85.3,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"margen_neto\"],\"agrupar_por\":[\"anio\"],\"filtros\":[{\"campo\":\"actividad\",\"valores\":[\"aves de corral\"]}],\"anios\":[2023],\"orden\":{\"metrica\":\"margen_neto\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-89",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1342,
+   "tokens": 93,
+   "tokens_por_segundo": 80.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Antioquia\"]}],\"anios\":[2025],\"variacion\":true,\"orden\":{\"metrica\":\"activos\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-90",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1551,
+   "tokens": 110,
+   "tokens_por_segundo": 79.6,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"anio\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"anios\":[2023],\"orden\":{\"metrica\":\"utilidad_neta\"}}"
+  },
+  {
+   "id": "prueba-91",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1319,
+   "tokens": 99,
+   "tokens_por_segundo": 84.2,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Caldas\"]}],\"anios\":[2023],\"orden\":{\"metrica\":\"utilidad_neta\"},\"limite\":1}"
+  },
+  {
+   "id": "prueba-92",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1030,
+   "tokens": 76,
+   "tokens_por_segundo": 85.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"agrupar_por\":[\"empresa\"],\"anios\":[2023],\"orden\":{\"metrica\":\"ingresos\"},\"limite\":15}"
+  },
+  {
+   "id": "prueba-93",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1957,
+   "tokens": 143,
+   "tokens_por_segundo": 80.7,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\",\"costo_ventas\",\"utilidad_bruta\",\"gastos_administracion\"],\"agrupar_por\":[\"empresa\"],\"filtros\":[{\"campo\":\"sector\",\"valores\":[\"Minas y petróleo\"]}],\"anios\":[2021,2022,2023,2024,2025],\"orden\":{\"metrica\":\"utilidad_bruta\"},\"limite\":10}"
+  },
+  {
+   "id": "prueba-94",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 684,
+   "tokens": 48,
+   "tokens_por_segundo": 87.9,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bolívar\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "prueba-95",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 836,
+   "tokens": 59,
+   "tokens_por_segundo": 84.1,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"agrupar_por\":[\"departamento\"],\"anios\":[2024],\"variacion\":true,\"orden\":{\"metrica\":\"activos\"}}"
+  },
+  {
+   "id": "prueba-96",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1093,
+   "tokens": 74,
+   "tokens_por_segundo": 80.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"activos\"],\"agrupar_por\":[\"departamento\"],\"anios\":[2025],\"variacion\":true,\"orden\":{\"metrica\":\"activos\"}}"
+  },
+  {
+   "id": "prueba-97",
+   "categoria": "seguimiento",
+   "correcta": true,
+   "ms": 1194,
+   "tokens": 84,
+   "tokens_por_segundo": 82.8,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"numero_empresas\"],\"agrupar_por\":[\"departamento\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Nariño\"]}],\"anios\":[2025],\"orden\":{\"metrica\":\"numero_empresas\"},\"limite\":10}"
+  },
+  {
+   "id": "prueba-98",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1240,
+   "tokens": 75,
+   "tokens_por_segundo": 67.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "prueba-99",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 724,
+   "tokens": 49,
+   "tokens_por_segundo": 82.5,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"utilidad_neta\"],\"filtros\":[{\"campo\":\"empresa\",\"valores\":[\"Ecopetrol\"]}],\"anios\":[2025]}"
+  },
+  {
+   "id": "prueba-100",
+   "categoria": "seguimiento",
+   "correcta": false,
+   "ms": 1091,
+   "tokens": 75,
+   "tokens_por_segundo": 78.4,
+   "producido": "{\"alcance\":\"consulta\",\"metricas\":[\"ingresos\"],\"filtros\":[{\"campo\":\"departamento\",\"valores\":[\"Bogotá D. C.\",\"Amazonas\",\"Antioquia\",\"Arauca\",\"Atlántico\",\"Bolívar\"]}],\"anios\":[2025]}"
+  }
+ ]
+}
