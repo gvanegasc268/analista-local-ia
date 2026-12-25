@@ -44,7 +44,7 @@ def crear_app(abrir: Callable[[], AbstractContextManager[Analista]]) -> FastAPI:
             app.state.analista = analista
             yield
 
-    app = FastAPI(title="Analista local", docs_url=None, redoc_url=None, lifespan=vida)
+    app = FastAPI(title="Ábaco", docs_url=None, redoc_url=None, lifespan=vida)
     # Sin esto, una página abierta en el navegador podría leer la API haciendo que su dominio apunte a 127.0.0.1.
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost"])
     turno = threading.Lock()  # el motor atiende una pregunta a la vez

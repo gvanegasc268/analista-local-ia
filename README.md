@@ -1,4 +1,4 @@
-# Analista local
+# Ábaco
 
 ![pruebas](https://github.com/gvanegasc268/analista-local-ia/actions/workflows/pruebas.yml/badge.svg)
 

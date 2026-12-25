@@ -89,7 +89,7 @@ def main(argumentos: list[str] | None = None) -> int:
             app = crear_app(lambda: abrir(args.modelo, args.capas_gpu))
             if not args.sin_navegador:
                 Timer(4, webbrowser.open, [f"http://127.0.0.1:{args.puerto}"]).start()
-            print(f"Analista local en http://127.0.0.1:{args.puerto}  (Ctrl+C para cerrar)")
+            print(f"Ábaco en http://127.0.0.1:{args.puerto}  (Ctrl+C para cerrar)")
             uvicorn.run(app, host="127.0.0.1", port=args.puerto, log_level="warning")
     except httpx.HTTPError as e:
         print(f"Error: se cortó la descarga ({e}). Repite la orden: sigue desde el último archivo.", file=sys.stderr)

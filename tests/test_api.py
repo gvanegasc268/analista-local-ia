@@ -108,4 +108,4 @@ def test_rechaza_un_umbral_infinito(cliente):
 
 def test_estado_y_pantalla(cliente):
     assert cliente.get("/api/estado").json()["empresas"] == 9
-    assert "Analista local" in cliente.get("/").text
+    assert "Ábaco" in cliente.get("/").text
