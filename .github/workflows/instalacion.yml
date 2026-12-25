@@ -1,0 +1,28 @@
+name: instalación
+
+# Instala desde cero con el modelo y los datos reales, y hace dos preguntas encadenadas.
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: [analista/preparar.py, analista/motor.py, iniciar.sh, .github/workflows/instalacion.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  instalar:
+    strategy:
+      fail-fast: false
+      matrix:
+        sistema: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.sistema }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -e .
+      - run: python -m analista preparar
+      - run: python -m analista verificar
+      - run: python -m analista preguntar --capas-gpu 0 "Top 5 de empresas del Huila por ingresos" "¿y en 2023?"

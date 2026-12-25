@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Se descargan o se generan: ver README
+modelos/
+herramientas/
+datos/crudo/
+datos/*.duckdb
+datos/*.duckdb.wal
+entrenamiento/salida/
+*.log
+.env

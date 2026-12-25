@@ -1,0 +1,39 @@
+# Palabras con tilde o eñe que la fuente publica dañadas. Una línea puede tener varias.
+# Nombres de empresas
+compañía compañia compañías compañias españa española españolas español caña cañas peña peñas niño niños niña piña muñoz
+ordóñez ordoñez castaño castañeda quiñones quiñonez núñez nuñez acuña montaña montañas montañita montaño cabaña cabañas
+viña viñas viñedos diseño diseños diseñadores señal señales señalización señalizaciones señora doña pequeño pequeños año
+años baño baños pañal pañales nariño nariñense nariñenses briceño londoño patiño cedeño riaño avendaño mariño zúñiga
+zuñiga ibáñez ibañez yáñez yañez cañón cañon piñeros peñaloza peñalosa peñalisa peñaranda peñablanca cañaveral
+cañaveralejo cañasgordas dueñas sueño sueños otoño leña leños extremeña bolaños tamaño antioqueña antioqueño fandiño
+campiña mondoñedo enseñanza teñido teñidos urueña noreña estupiñán carreño llaña albañiles brasileña madroño isleño
+cariño pedreña traslaviña casamontaña transcastañeda coveñas daños
+bogotá medellín urabá tuluá bolívar américa león lópez gómez vélez rodríguez martínez gonzález hernández guzmán cortés
+ramón cóndor génesis éxito anónima cía razón
+# Actividades económicas y razones sociales
+construcción fabricación artículos ingeniería ingenierías consultoría consultaría vehículos químico químicos química
+químicas ferretería administración farmacéutico farmacéuticos farmacéuticas elaboración cosméticos calefacción
+fontanería alcohólicas extracción técnica técnicas técnico técnicos cría gestión informática informáticas informáticos
+retribución básica básicas básicos confección plástico plásticos científicas programación análisis vías distribución
+planificación petróleo petróleos doméstico domésticos jurídicas reparación azúcar impresión conservación explotación
+cárnicos botánicos cartón agrícola agrícolas metálicos metálicas público pública sólidos líquidos plátano eléctrica
+eléctricas eléctrico eléctricos termoeléctrica educación información lácteos periférico periféricos electrónico
+electrónicos iluminación molinería periódicos periódicas panadería carbón electrodomésticos gasodomésticos teneduría
+auditoría asesoría asesorías papelería producción edición tecnología tecnologías tecnológica tecnológicas agrotecnológico
+víveres preparación metalíferos tubérculos café sucedáneos televisión terminación hormigón internación práctica
+transmisión fúnebres depósito depósitos energía refinación médica médico médicos películas cinematográficas manipulación
+organización tejeduría ganadería alámbricas inalámbricas calificación odontológicos odontológica inorgánicos espectáculos
+carpintería ebanistería atención radiodifusión carrocerías fundición formación bisutería generación realización opinión
+confitería impregnación diagnóstico aéreo aérea provisión través raíces crustáceos mensajería temáticos talabartería
+guarnicionería navegación aromáticas propagación celulósicas tostión además caolín turísticos recolección óptica óptico
+ópticos comunicación mercancías cuchillería telecomunicación válvulas elevación instalación clínica clínicas disposición
+partículas tuberías evacuación cestería espartería fotografía acuático máquinas académica cafeterías exhibición
+demolición destilación rectificación recuperación marítimo marítima farináceos peluquería cerámica evaluación neumática
+neumáticos hidráulica móviles sintéticas sintético captación grabación música colocación intermediación terapéutico
+comercialización férreo fotográfico postproducción posproducción baterías creación capitalización almidón medición
+zoológicos afiliación níquel irradiación históricos regulación políticas jardinería régimen magnéticos prestación
+inversión logística logísticas minería joyería droguería protección colección corporación fundación aviación solución
+nutrición importación exportación promoción reorganización reestructuración liquidación ejecución trámite negociación
+unión exploración visión cimentación innovación estación integración automatización instrumentación tradición congregación
+económica estratégicas avícola asfálticos telefónica fábrica láminas grúas almacén cristalería mármoles computación
+manutención cantería geotécnicas
